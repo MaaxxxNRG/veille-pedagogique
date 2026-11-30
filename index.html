@@ -44,7 +44,7 @@ svg{flex:none}
 header.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px)}
 .bar{display:flex;align-items:center;gap:10px 16px;flex-wrap:wrap;min-height:76px;padding-block:10px}
 .mark{display:flex;align-items:center;gap:10px;font-family:var(--head);font-weight:800;font-size:26px;letter-spacing:-.02em;margin-right:auto}
-.mark svg{width:38px;height:38px}
+.mark svg,.mark img{width:38px;height:38px;border-radius:10px}
 nav.tabs{display:flex;gap:4px;overflow-x:auto;order:3;flex-basis:100%;padding:2px}
 @media(min-width:1060px){nav.tabs{order:0;flex-basis:auto}}
 .nav{flex:none;border:0;background:none;padding:8px 14px;min-height:42px;border-radius:999px;color:var(--mute);font-weight:600;font-size:15px;transition:transform .2s cubic-bezier(.3,1.6,.5,1)}
@@ -214,7 +214,7 @@ dialog::backdrop{background:var(--veil)}
 </head>
 <body>
 <header class="top"><div class="wrap bar">
-  <div class="mark"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="13" fill="var(--peach)"/><circle cx="17" cy="17" r="7" fill="var(--cream)"/><path d="M26.5 26.5l8 8" stroke="var(--t-ia)" stroke-width="6" stroke-linecap="round"/><path d="M20 4c4-3 9-2 11 1-4 2-8 2-11-1z" fill="var(--t-adultes)"/></svg>La Veille</div>
+  <div class="mark"><img src="icon.svg" alt="" width="38" height="38">La Veille</div>
   <nav class="tabs" id="tabs" aria-label="Sections"></nav>
   <button class="btn add" id="fab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span class="lbl">Ajouter</span></button>
   <div class="seg" role="group" aria-label="Apparence"><button data-t="light">Jour</button><button data-t="dark">Nuit</button><button data-t="system">Auto</button></div>
