@@ -1,6 +1,6 @@
 {
-  "lastRun": "2026-11-28T11:28:34+01:00",
-  "note": "Semaine du 20 au 28 novembre 2026 : 14 nouveautés",
+  "lastRun": "2026-12-04T03:31:37+01:00",
+  "note": "Semaine du 27 novembre au 4 décembre 2026 : 13 nouveautés",
   "items": [
     {
       "id": "contractor-reyes-2026",
@@ -975,6 +975,313 @@
         "resume": "Cette chronique passe en revue trois études américaines sur les restrictions du téléphone à l'école, adoptées par au moins 40 États depuis 2023. Une étude sur un district de Floride, une étude nationale sur les pochettes verrouillables et une étude Harvard/NWEA trouvent toutes des gains scolaires minuscules ou nuls, le plus élevé étant de 0,0087 écart-type, soit environ une à deux semaines d'apprentissage par an, un effet non significatif avec la méthode prévue initialement. Les exclusions ont d'abord augmenté puis diminué, et aucune étude n'a mesuré l'usage du téléphone en dehors de l'école."
       },
       "addedAt": "2026-11-28T11:28:34+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "xiao-2026-prompting-instruction",
+      "type": "paper",
+      "lang": "en",
+      "theme": "ia",
+      "date": "2026-11-28",
+      "title": "Brief instruction durably improves students' generative AI prompting skills but not academic performance",
+      "authors": "Ruiwei Xiao, Runlong Ye, Xinying Hou, Jessica Wen, Harsh Kumar, Michael Liut, John Stamper",
+      "source": "Scientific Reports (2026)",
+      "url": "https://doi.org/10.1038/s41598-026-81859-2",
+      "abstract": "Universities tell students to use generative AI to learn rather than to get answers, but how to teach this had not been tested. In a randomized controlled trial with 431 students in an introductory programming course, four instructional approaches, from a two-sentence reminder to a multi-step constructive task, all increased learning-oriented prompting, with gains of 8 to 51 percentage points that grew with the level of engagement and persisted at a six-week follow-up. Final exam scores, however, did not differ between conditions.",
+      "resume": {
+        "q": "Peut-on apprendre aux étudiants à utiliser l'IA générative pour apprendre (et non pour obtenir la solution), et cela améliore-t-il leurs résultats ?",
+        "m": "Essai contrôlé randomisé auprès de 431 étudiants d'un cours d'initiation à la programmation, avec quatre consignes allant d'un simple rappel de deux phrases à une tâche constructive en plusieurs étapes, et un suivi six semaines plus tard, en fin de semestre.",
+        "r": "Les quatre approches augmentent durablement les requêtes orientées vers l'apprentissage, de 8 à 51 points de pourcentage selon le degré d'engagement demandé ; l'usage volontaire et la confiance progressent aussi. En revanche, aucune différence n'apparaît à l'examen final.",
+        "p": "Former explicitement à « bien prompter pour apprendre » fonctionne, et une activité plus engageante rapporte davantage qu'un simple rappel. Mais cette compétence ne suffit pas à elle seule à améliorer les acquis : il faut aussi concevoir les tâches et l'évaluation."
+      },
+      "vulga": "Peut-on apprendre aux étudiants à se servir de l'IA comme d'un professeur particulier plutôt que comme d'une machine à corrigés ? Dans un cours de programmation, 431 étudiants ont reçu des consignes plus ou moins poussées, du simple rappel à un vrai exercice guidé. Tous ont ensuite posé des questions plus utiles pour apprendre, et l'effet tenait encore six semaines après, surtout avec l'exercice guidé. C'est comme apprendre à poser de bonnes questions à un expert : on gagne en méthode, mais pas forcément en note. Limite : un seul cours d'informatique, et aucun gain mesuré à l'examen final.",
+      "trad": {
+        "titre": "Une brève formation améliore durablement la façon dont les étudiants formulent leurs requêtes à l'IA générative, mais pas leurs résultats scolaires",
+        "resume": "Les universités demandent aux étudiants d'utiliser l'IA générative pour apprendre plutôt que pour obtenir des réponses, mais la manière d'enseigner cela n'avait pas été testée. Dans un essai contrôlé randomisé (randomized controlled trial) mené auprès de 431 étudiants d'un cours d'initiation à la programmation, quatre approches pédagogiques, allant d'un rappel de deux phrases à une tâche constructive en plusieurs étapes, ont toutes accru les requêtes orientées vers l'apprentissage (learning-oriented prompting), avec des gains de 8 à 51 points de pourcentage qui augmentaient avec le niveau d'engagement et persistaient lors d'un suivi à six semaines. Les notes à l'examen final, en revanche, ne différaient pas entre les conditions."
+      },
+      "addedAt": "2026-12-04T03:31:37+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "huang-sitler-2026-genai-writing-retention",
+      "type": "paper",
+      "lang": "en",
+      "theme": "ia",
+      "date": "2026-12-01",
+      "title": "Effects of GenAI writing workshops on retention of CAF variables: An exploratory study",
+      "authors": "Jerry Huang, Trevor Sitler",
+      "source": "Asian-Pacific Journal of Second and Foreign Language Education, 11, article 99",
+      "url": "https://doi.org/10.1186/s40862-026-00474-w",
+      "abstract": "This exploratory study followed 17 first-year EFL students at a Japanese university who wrote with ChatGPT for two semesters and then rewrote their final portfolio essay by hand in an unannounced, unassisted 90-minute exam. Compared with their AI-assisted versions, all students wrote fewer words and simpler sentences, and error rates rose while lexical diversity and modal verb use fell significantly. The authors caution that the small convenience sample limits generalisation.",
+      "resume": {
+        "q": "Ce que des étudiants produisent en anglais avec l'aide de ChatGPT se maintient-il quand ils doivent écrire seuls ?",
+        "m": "Étude exploratoire auprès de 17 étudiants japonais de première année (anglais langue étrangère, niveau A2 à B2 estimé) ayant écrit avec ChatGPT pendant deux semestres, puis réécrit à la main leur dernier essai lors d'un examen surprise de 90 minutes sans aide. Comparaison de la complexité, de la précision et de l'aisance (CAF) des deux versions.",
+        "r": "Sans IA, tous les étudiants écrivent moins de mots et des phrases moins complexes ; le taux d'erreurs augmente (p ajusté = 0,003) et la diversité lexicale baisse (p ajusté < 0,001). Les marqueurs de discours et d'opinion ne changent pas significativement.",
+        "p": "La qualité d'un écrit assisté par l'IA ne dit pas ce que l'apprenant sait faire seul. Prévoir des temps de production sans aide, et évaluer la compétence autonome, reste indispensable dans un dispositif qui intègre l'IA."
+      },
+      "vulga": "Quand on rédige avec ChatGPT, qu'en reste-t-il une fois l'outil retiré ? Dix-sept étudiants japonais ont écrit en anglais avec l'IA pendant un an, puis ont dû réécrire leur meilleur texte seuls, à la main, sans prévenir. Résultat : des textes plus courts, plus simples, avec plus de fautes et un vocabulaire moins varié. C'est comme marcher avec des béquilles : on avance bien, mais les muscles ne se renforcent pas forcément. En pratique, alterner travail assisté et productions sans aide pour vérifier ce qui est vraiment acquis. Limite : très petit échantillon, sans groupe de comparaison, étude exploratoire.",
+      "trad": {
+        "titre": "Effets d'ateliers d'écriture avec l'IA générative sur le maintien des variables CAF : une étude exploratoire",
+        "resume": "Cette étude exploratoire a suivi 17 étudiants de première année en anglais langue étrangère (EFL) dans une université japonaise, qui ont écrit avec ChatGPT pendant deux semestres puis ont réécrit à la main l'essai final de leur portfolio lors d'un examen de 90 minutes, non annoncé et sans aide. Par rapport à leurs versions assistées par l'IA, tous les étudiants ont écrit moins de mots et des phrases plus simples, et le taux d'erreurs a augmenté tandis que la diversité lexicale et l'usage des verbes modaux ont baissé de façon significative. Les auteurs avertissent que le petit échantillon de convenance limite la généralisation."
+      },
+      "addedAt": "2026-12-04T03:31:37+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "edsurge-2026-teacher-in-the-loop",
+      "type": "article",
+      "lang": "en",
+      "theme": "ia",
+      "date": "2026-12-02",
+      "title": "Why a Teacher in the Loop Isn't Optional in the Classroom",
+      "authors": "EdSurge Staff",
+      "source": "EdSurge",
+      "url": "https://www.edsurge.com/news/why-a-teacher-in-the-loop-isnt-optional-in-the-classroom",
+      "abstract": "Drawing on a podcast episode, this piece argues that teachers must stay involved when AI is used in class. In Candace Walkington's study, seven middle school math teachers used ChatGPT to personalise word problems for 521 students and had to keep revising the output; generic interests fell flat while problems tied to a specific game connected, and the editing effort had not decreased after three years. A high school English teacher describes using AI openly for brainstorming, with unreliable school technology as her main obstacle.",
+      "resume": {
+        "q": "Peut-on laisser l'IA personnaliser seule des contenus pédagogiques ?",
+        "m": "Article tiré d'un épisode de podcast : étude de Candace Walkington (Southern Methodist University) avec 7 enseignants de mathématiques et 521 élèves de collège, et témoignage d'une enseignante d'anglais de lycée dans l'Illinois.",
+        "r": "Les problèmes générés par ChatGPT devaient être constamment retouchés ; les thèmes génériques (« les jeux vidéo ») ne fonctionnaient pas, contrairement aux références précises à un jeu populaire. Après trois ans, et malgré la formation, l'effort d'adaptation n'avait pas diminué, d'où un risque d'abandon. L'enseignante d'anglais utilise l'IA comme partenaire de remue-méninges, freinée surtout par un matériel peu fiable.",
+        "p": "Prévoir dans tout projet de personnalisation par IA le temps de relecture et d'ajustement par un humain : ce coût ne disparaît pas avec l'habitude, et la pertinence tient à la connaissance fine du public."
+      },
+      "trad": {
+        "titre": "Pourquoi un enseignant dans la boucle n'est pas facultatif en classe",
+        "resume": "S'appuyant sur un épisode de podcast, cet article soutient que les enseignants doivent rester impliqués lorsque l'IA est utilisée en classe. Dans l'étude de Candace Walkington, sept enseignants de mathématiques de collège ont utilisé ChatGPT pour personnaliser des problèmes pour 521 élèves et ont dû retravailler sans cesse ce qui était produit ; les centres d'intérêt génériques ne fonctionnaient pas alors que les problèmes liés à un jeu précis trouvaient un écho, et l'effort de retouche n'avait pas diminué au bout de trois ans. Une enseignante d'anglais de lycée décrit son usage ouvert de l'IA pour le remue-méninges, avec un matériel scolaire peu fiable comme principal obstacle."
+      },
+      "addedAt": "2026-12-04T03:31:37+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "ihe-2026-student-voice-experience",
+      "type": "article",
+      "lang": "en",
+      "theme": "ia",
+      "date": "2026-12-03",
+      "title": "The State of the College Student Experience",
+      "authors": "Joshua Bay",
+      "source": "Inside Higher Ed",
+      "url": "https://www.insidehighered.com/news/student-success/academic-life/2026/12/03/state-college-student-experience",
+      "abstract": "This piece discusses Inside Higher Ed's Student Voice survey of more than 5,000 US undergraduates. On AI, 34% say it helps them complete work more efficiently, 33% that it boosts their confidence with difficult concepts, 30% that they rely less on professors or tutors, and 25% that they change how they write to avoid false AI-detector flags. Students and administrators also diverge sharply on barriers: 11% of students cite inadequate preparation versus 47% of administrators.",
+      "resume": {
+        "q": "Comment les étudiants américains vivent-ils leurs études, et quelle place l'IA y prend-elle ?",
+        "m": "Échange entre un journaliste et la responsable éditoriale d'Inside Higher Ed autour de l'enquête Student Voice (plus de 5 000 étudiants de premier cycle), comparée à une enquête auprès d'administrateurs ; méthodologie détaillée non précisée.",
+        "r": "34 % disent que l'IA les rend plus efficaces, 33 % qu'elle les aide sur les notions difficiles, 30 % qu'ils sollicitent moins enseignants et tuteurs, et 25 % modifient leur écriture pour ne pas être faussement repérés par les détecteurs. 11 % des étudiants citent une préparation insuffisante comme obstacle, contre 47 % des administrateurs.",
+        "p": "Signal d'alerte : l'IA peut remplacer l'aide humaine plutôt que la compléter. Penser l'accompagnement (tutorat, échanges avec le formateur) pour qu'il reste attractif, et se méfier des détecteurs qui dégradent la confiance."
+      },
+      "trad": {
+        "titre": "L'état de l'expérience étudiante à l'université",
+        "resume": "Cet article commente l'enquête Student Voice d'Inside Higher Ed menée auprès de plus de 5 000 étudiants américains de premier cycle. Concernant l'IA, 34 % disent qu'elle les aide à faire leur travail plus efficacement, 33 % qu'elle renforce leur confiance face aux notions difficiles, 30 % qu'ils comptent moins sur les enseignants ou les tuteurs, et 25 % qu'ils modifient leur façon d'écrire pour éviter d'être faussement signalés par les détecteurs d'IA. Étudiants et administrateurs divergent aussi nettement sur les obstacles : 11 % des étudiants citent une préparation insuffisante, contre 47 % des administrateurs."
+      },
+      "addedAt": "2026-12-04T03:31:37+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "yin-2026-chronotype-encoding",
+      "type": "paper",
+      "lang": "en",
+      "theme": "cognition",
+      "date": "2026-11-30",
+      "title": "When we learn: encoding time and memory in actigraphy derived chronotype groups",
+      "authors": "Shijia Yin, Elyse J. Carlson, Mark E. Wheeler",
+      "source": "npj Biological Timing and Sleep, 3, article 53",
+      "url": "https://doi.org/10.1038/s44323-026-00117-w",
+      "abstract": "This study asks whether learning at a time that mismatches one's biological clock affects all chronotypes or mainly evening types. Young adults, classified as morning- or evening-oriented from actigraphy data, learned material at 8 AM or 8 PM and were tested again one week later. The overall chronotype-by-time interaction was not significant, but evening types remembered less on both initial and delayed tests after morning learning, whereas morning types performed consistently; delayed memory depended mainly on initial performance, not on retrieval time or sleep duration.",
+      "resume": {
+        "q": "L'heure à laquelle on apprend influence-t-elle la mémorisation différemment selon que l'on est « du matin » ou « du soir » ?",
+        "m": "Jeunes adultes classés en chronotypes à partir de mesures d'actimétrie (capteur d'activité porté au poignet) ; apprentissage à 8 h ou à 20 h, puis tests de rappel immédiat et une semaine plus tard. Taille d'échantillon non précisée dans le résumé disponible.",
+        "r": "L'interaction globale chronotype × horaire n'est pas significative. Mais les personnes « du soir » retiennent moins, au test initial comme au test différé, quand elles apprennent le matin ; les personnes « du matin » sont stables. Le rappel à une semaine dépend surtout de la performance initiale, pas de l'heure du test ni du temps de sommeil.",
+        "p": "La première séance d'apprentissage est décisive : pour un public jeune adulte, éviter de placer les contenus nouveaux et exigeants très tôt le matin, ou proposer des créneaux variés et des ressources consultables plus tard."
+      },
+      "vulga": "Apprend-on aussi bien à 8 h qu'à 20 h ? Des chercheurs ont mesuré le rythme naturel de jeunes adultes grâce à un bracelet d'activité, puis les ont fait apprendre le matin ou le soir. Les « couche-tard » retenaient moins quand ils apprenaient tôt, et ce retard se retrouvait une semaine après ; les « lève-tôt », eux, s'en sortaient bien aux deux horaires. Un peu comme démarrer une voiture à froid : le premier trajet compte. En pratique, éviter de concentrer les notions nouvelles en tout début de matinée. Limite : l'effet global n'est pas significatif, et l'étude porte sur de jeunes adultes en laboratoire.",
+      "trad": {
+        "titre": "Quand nous apprenons : moment de l'encodage et mémoire dans des groupes de chronotypes établis par actimétrie",
+        "resume": "Cette étude se demande si apprendre à un moment décalé par rapport à son horloge biologique pénalise tous les chronotypes ou surtout les profils du soir. De jeunes adultes, classés comme orientés matin ou soir à partir de données d'actimétrie (actigraphy), ont appris du matériel à 8 h ou à 20 h et ont été testés de nouveau une semaine plus tard. L'interaction globale entre chronotype et horaire n'était pas significative, mais les profils du soir retenaient moins aux tests initial et différé après un apprentissage le matin, alors que les profils du matin obtenaient des performances constantes ; la mémoire différée dépendait surtout de la performance initiale, et non de l'heure du rappel ni de la durée du sommeil."
+      },
+      "addedAt": "2026-12-04T03:31:37+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "gilbert-himmelsbach-2026-fadeout",
+      "type": "paper",
+      "lang": "en",
+      "theme": "evaluation",
+      "date": "2026-12",
+      "title": "Is Effect Fadeout Worse Than We Think? Adjusting for Correlated Sampling Error in Meta-Analyses of Behavioral Interventions",
+      "authors": "Joshua B. Gilbert, Zachary Himmelsbach",
+      "source": "EdWorkingPapers (Annenberg Institute), 26-1394",
+      "url": "https://doi.org/10.26300/87r9-qm15",
+      "abstract": "Meta-analyses often gauge how long intervention effects last by regressing follow-up effect sizes on end-of-intervention effect sizes, ignoring that both share sampling error. The authors show that independent error weakens this slope while positively correlated error inflates it, so existing persistence estimates are ambiguous. A sensitivity analysis on behavioural intervention data suggests the usual model slightly overstates persistence (0.43 versus 0.40 assuming a sampling correlation of 0.5), and an R package is provided.",
+      "resume": {
+        "q": "Les méta-analyses surestiment-elles la durée des effets des interventions éducatives et comportementales ?",
+        "m": "Analyse statistique de la méthode classique (régression des effets au suivi sur les effets en fin d'intervention), puis analyse de sensibilité sur des données méta-analytiques d'interventions comportementales ; outil R « ghreg » fourni.",
+        "r": "L'erreur d'échantillonnage commune aux deux mesures peut gonfler la pente de persistance. Avec une corrélation supposée de 0,5, le modèle classique surestime légèrement la persistance (0,43 contre 0,40).",
+        "p": "Rester prudent face aux effets « durables » annoncés par les études : les gains mesurés à la fin d'une formation s'estompent souvent, un peu plus qu'on ne le pense. D'où l'intérêt de prévoir des rappels et une évaluation à distance."
+      },
+      "vulga": "Quand une formation marche, l'effet dure-t-il ? Pour le savoir, les chercheurs comparent souvent le gain mesuré juste après l'intervention avec celui mesuré des mois plus tard. Cet article montre qu'un biais statistique peut rendre ce lien artificiellement fort, un peu comme deux photos prises avec le même objectif rayé : elles se ressemblent en partie à cause du défaut commun. Corrigé, l'effet s'estompe légèrement plus vite qu'on ne le croyait. En pratique : se méfier des promesses d'effets durables et planifier des réactivations. Limite : la correction dépend d'une hypothèse sur l'ampleur de ce biais, ici fixée par les auteurs.",
+      "trad": {
+        "titre": "L'estompement des effets est-il pire que nous le pensons ? Corriger l'erreur d'échantillonnage corrélée dans les méta-analyses d'interventions comportementales",
+        "resume": "Les méta-analyses évaluent souvent la durée des effets d'une intervention en régressant les tailles d'effet au suivi sur les tailles d'effet en fin d'intervention, sans tenir compte du fait que les deux partagent une erreur d'échantillonnage (sampling error). Les auteurs montrent qu'une erreur indépendante atténue cette pente alors qu'une erreur positivement corrélée la gonfle, de sorte que les estimations existantes de persistance sont ambiguës. Une analyse de sensibilité sur des données d'interventions comportementales suggère que le modèle habituel surestime légèrement la persistance (0,43 contre 0,40 en supposant une corrélation d'échantillonnage de 0,5), et un package R est fourni."
+      },
+      "addedAt": "2026-12-04T03:31:37+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "rodriguez-segura-2026-years-of-learning",
+      "type": "paper",
+      "lang": "en",
+      "theme": "politiques",
+      "date": "2026-12",
+      "title": "When the Meaning of \"Years of Learning\" Depends on the Benchmark",
+      "authors": "Daniel Rodriguez-Segura",
+      "source": "EdWorkingPapers (Annenberg Institute), 26-1664",
+      "url": "https://doi.org/10.26300/4gf8-k919",
+      "abstract": "Researchers often convert standardised effects into months or years of learning using a business-as-usual benchmark of grade-to-grade progress. Using harmonised numeracy data from grades 1 to 4 in 13 settings across six low- and middle-income countries, with the same students taking two different tests, the paper finds that grade-to-grade gains vary widely across settings, even within a country, and depend on the test used in nearly half the settings. The author recommends benchmarks matched to the study population and assessment, reported alongside plausible alternatives.",
+      "resume": {
+        "q": "Peut-on se fier aux conversions d'effets en « mois » ou « années d'apprentissage » ?",
+        "m": "Données harmonisées de numératie (CP au CM1) dans 13 contextes de six pays à revenu faible ou intermédiaire ; les mêmes élèves passent deux tests (compétences de base et numératie plus large).",
+        "r": "La progression d'une classe à l'autre varie fortement selon les contextes, même au sein d'un pays, et dépend du test utilisé dans près de la moitié des contextes. Un même effet standardisé peut donc correspondre à des gains très différents.",
+        "p": "Lire avec prudence les annonces du type « l'équivalent de X mois d'apprentissage » : demander quel repère a servi à la conversion et s'il correspond au public visé."
+      },
+      "vulga": "Quand une étude annonce qu'un dispositif fait gagner « trois mois d'apprentissage », que veut dire ce chiffre ? Pour convertir un effet en mois, on le compare à ce qu'un élève progresse habituellement en un an. Or ce rythme habituel change beaucoup selon le pays, l'école et même le test utilisé. C'est comme convertir une distance en « heures de marche » : tout dépend de qui marche et sur quel terrain. Ce travail suggère de toujours préciser la référence choisie. En pratique : interroger ces conversions avant de comparer deux dispositifs. Limite : données limitées aux mathématiques en primaire, dans des pays à revenu faible ou intermédiaire.",
+      "trad": {
+        "titre": "Quand le sens des « années d'apprentissage » dépend du point de référence",
+        "resume": "Les chercheurs convertissent souvent des effets standardisés en mois ou en années d'apprentissage (years of learning) à l'aide d'un point de référence correspondant à la progression habituelle d'une classe à l'autre. À partir de données harmonisées de numératie de la 1re à la 4e année dans 13 contextes de six pays à revenu faible ou intermédiaire, où les mêmes élèves ont passé deux tests différents, l'article constate que les gains d'une classe à l'autre varient fortement selon les contextes, même au sein d'un pays, et dépendent du test utilisé dans près de la moitié des contextes. L'auteur recommande des points de référence adaptés à la population étudiée et à l'évaluation, présentés avec des alternatives plausibles."
+      },
+      "addedAt": "2026-12-04T03:31:37+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "jackson-wolf-2026-evidence-framework",
+      "type": "paper",
+      "lang": "en",
+      "theme": "politiques",
+      "date": "2026-12",
+      "title": "A Policy Framework for Building Relevant and Rigorous Evidence in Education",
+      "authors": "Cara Jackson, Rebecca Wolf",
+      "source": "EdWorkingPapers (Annenberg Institute), 26-1668",
+      "url": "https://doi.org/10.26300/xxc4-r065",
+      "abstract": "The US Every Student Succeeds Act ranks evidence by causal rigour, yet education leaders often want implementation guidance and findings from settings like their own. The authors argue that weak demand for evidence may reflect the kind of evidence supplied, and propose a framework with three dimensions: implementation, causal impact and relevance. Applied to three successive evaluations of the Building Assets, Reducing Risks programme, it shows how evidence accumulates and exposes gaps, such as missing cost data, that an impact-only rating would miss.",
+      "resume": {
+        "q": "Comment produire des preuves en éducation à la fois rigoureuses et utiles aux décideurs de terrain ?",
+        "m": "Proposition théorique d'un cadre en trois dimensions (mise en œuvre, impact causal, pertinence pour le contexte), illustrée par trois évaluations successives du programme Building Assets, Reducing Risks ; recommandations aux échelons fédéral, des États et des districts.",
+        "r": "La faible utilisation des preuves tiendrait en partie à leur nature : les décideurs cherchent des conseils de mise en œuvre et des contextes proches. Le cadre montre comment les preuves s'accumulent et révèle des manques, comme l'absence de données de coût, invisibles dans un classement fondé sur le seul impact.",
+        "p": "Pour juger un dispositif de formation, ne pas se limiter à « est-ce que ça marche ? » : chercher aussi comment il a été mis en œuvre, à quel coût et dans quel contexte comparable au sien."
+      },
+      "vulga": "Pourquoi les décideurs utilisent-ils si peu la recherche ? Ces autrices suggèrent que les études proposées ne répondent pas toujours à leurs questions. Les classements officiels américains valorisent surtout les expériences qui prouvent un effet, alors qu'un responsable veut aussi savoir comment mettre le dispositif en place, combien il coûte et s'il a été testé dans un contexte proche du sien. C'est comme choisir un restaurant uniquement sur sa note globale, sans savoir le prix ni s'il est près de chez soi. Leur grille croise donc trois critères : mise en œuvre, impact, pertinence. Limite : cadre conceptuel illustré par un seul programme.",
+      "trad": {
+        "titre": "Un cadre d'action publique pour produire des preuves pertinentes et rigoureuses en éducation",
+        "resume": "La loi américaine Every Student Succeeds Act classe les preuves selon leur rigueur causale, alors que les responsables éducatifs veulent souvent des conseils de mise en œuvre et des résultats issus de contextes semblables au leur. Les autrices soutiennent que la faible demande de preuves pourrait refléter le type de preuves proposées, et proposent un cadre à trois dimensions : mise en œuvre, impact causal et pertinence. Appliqué à trois évaluations successives du programme Building Assets, Reducing Risks, il montre comment les preuves s'accumulent et révèle des lacunes, comme l'absence de données de coût, qu'une évaluation fondée sur le seul impact ne verrait pas."
+      },
+      "addedAt": "2026-12-04T03:31:37+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "hechinger-2026-georgia-literacy-coaches",
+      "type": "article",
+      "lang": "en",
+      "theme": "adultes",
+      "date": "2026-11-30",
+      "title": "Improving kids' literacy is hard. This state bets that coaching for teachers can help",
+      "authors": "Jeff Amy",
+      "source": "The Hechinger Report",
+      "url": "https://hechingerreport.org/improving-kids-literacy-is-hard-georgia-bets-that-coaching-for-teachers-can-help/",
+      "abstract": "Georgia is spending $70 million this year to put literacy coaches in its more than 1,300 K-3 schools, betting that ongoing coaching will help teachers apply the science-of-reading training most have already taken. Three years into the reform, state test results show no clear improvement, funding per school falls short of a coach's salary, and training has been uneven. In the lowest-performing schools, a year of coaching was followed by a 15% average gain on district screening tests.",
+      "resume": {
+        "q": "L'accompagnement individualisé (coaching) des enseignants peut-il faire progresser la lecture des élèves ?",
+        "m": "Reportage sur la réforme de la Géorgie (États-Unis), avec entretiens de responsables et de districts, et rappel de travaux sur le coaching (Mississippi) et sur le volume de pratique nécessaire.",
+        "r": "70 millions de dollars pour des coachs dans plus de 1 300 écoles maternelles et élémentaires ; une étude citée estime qu'il faut 30 à 80 heures de formation, coaching et pratique pour maîtriser une compétence. Pas d'amélioration claire aux tests de l'État après trois ans, mais +15 % en moyenne aux tests de repérage dans les écoles les plus en difficulté après un an. Financement insuffisant (environ 54 000 dollars par école) et formation des coachs inégale.",
+        "p": "Une formation ponctuelle (module en ligne, journée) change rarement les pratiques : prévoir un accompagnement dans la durée, avec observation et retours, et des coachs eux-mêmes bien formés et soutenus par la direction."
+      },
+      "trad": {
+        "titre": "Améliorer la lecture des enfants est difficile. Cet État parie que l'accompagnement des enseignants peut aider",
+        "resume": "La Géorgie consacre cette année 70 millions de dollars à placer des coachs en lecture dans ses plus de 1 300 écoles de la maternelle à la 3e année, en pariant qu'un accompagnement continu (coaching) aidera les enseignants à appliquer la formation sur la science de la lecture (science of reading) que la plupart ont déjà suivie. Trois ans après le début de la réforme, les résultats aux tests de l'État ne montrent pas d'amélioration nette, le financement par école ne couvre pas le salaire d'un coach et la formation a été inégale. Dans les écoles les moins performantes, une année de coaching a été suivie d'un gain moyen de 15 % aux tests de repérage des districts."
+      },
+      "addedAt": "2026-12-04T03:31:37+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "brookings-2026-california-ai-redesign",
+      "type": "report",
+      "lang": "en",
+      "theme": "politiques",
+      "date": "2026-11-30",
+      "title": "Redesigning California's education systems for an AI world: 4 moves to prepare young people for an uncertain future",
+      "authors": "Rebecca Winthrop, Michael Fullan, Marcela Escobari et al.",
+      "source": "Brookings Institution",
+      "url": "https://www.brookings.edu/articles/redesigning-californias-education-systems-for-an-ai-world-4-moves-to-prepare-young-people-for-an-uncertain-future/",
+      "abstract": "Based on labour market analysis, stakeholder interviews, school visits and a review of more than 150 documents, this report proposes four moves for California: use AI to support middle and high school transformation, redefine college and career readiness, turn data into action, and build a coherent whole-system strategy. It stresses funding implementation conditions alongside technology and having teachers and leaders learn the way students should learn.",
+      "resume": {
+        "q": "Comment un système éducatif peut-il se réorganiser pour préparer les jeunes à un monde transformé par l'IA ?",
+        "m": "Rapport de la Brookings Institution sur la Californie, fondé sur une analyse du marché du travail, des entretiens, des visites d'établissements et la revue de plus de 150 documents. Résultats chiffrés non précisés dans le résumé disponible.",
+        "r": "Quatre leviers : utiliser l'IA au service de la transformation du collège et du lycée (en finançant les conditions de mise en œuvre, pas seulement les outils) ; redéfinir ce qu'est « être prêt » pour les études et l'emploi et évaluer les compétences qui comptent ; transformer les données en action ; bâtir une stratégie cohérente sur la durée, où enseignants et cadres apprennent comme les élèves devraient apprendre.",
+        "p": "Utile pour cadrer un projet IA en formation : partir des objectifs d'apprentissage et des compétences visées plutôt que de l'outil, et prévoir la formation des formateurs selon les mêmes principes que ceux appliqués aux apprenants."
+      },
+      "vulga": "Comment préparer les jeunes à un monde du travail bouleversé par l'IA ? Ce rapport sur la Californie, appuyé sur des entretiens, des visites d'écoles et l'analyse de plus de 150 documents, propose quatre chantiers : mettre l'IA au service des projets pédagogiques existants, redéfinir les compétences attendues à la sortie du lycée, mieux exploiter les données et tenir une stratégie cohérente dans la durée. C'est comme rénover une maison : acheter des outils neufs ne suffit pas sans plan d'ensemble ni artisans formés. À retenir : commencer par les objectifs, former les formateurs. Limite : rapport de recommandations, pas une évaluation d'efficacité.",
+      "trad": {
+        "titre": "Repenser les systèmes éducatifs de Californie pour un monde marqué par l'IA : 4 leviers pour préparer les jeunes à un avenir incertain",
+        "resume": "S'appuyant sur une analyse du marché du travail, des entretiens avec des acteurs, des visites d'établissements et la revue de plus de 150 documents, ce rapport propose quatre leviers pour la Californie : utiliser l'IA pour soutenir la transformation du collège et du lycée, redéfinir la préparation aux études supérieures et à l'emploi (college and career readiness), transformer les données en action et construire une stratégie cohérente à l'échelle de tout le système. Il insiste sur le financement des conditions de mise en œuvre en plus de la technologie et sur le fait que les enseignants et les responsables apprennent de la manière dont les élèves devraient apprendre."
+      },
+      "addedAt": "2026-12-04T03:31:37+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "cafe-2026-ados-numerique-adoprivacy",
+      "type": "article",
+      "lang": "fr",
+      "theme": "politiques",
+      "date": "2026-12-03",
+      "title": "Les ados du numérique : savoir et agir",
+      "authors": "Jean-Michel Le Baut",
+      "source": "Le Café pédagogique",
+      "url": "https://www.cafepedagogique.net/2026/12/03/les-ados-du-numerique-savoir-et-agir/",
+      "abstract": "Recension de l'ouvrage collectif dirigé par Sophie Jehel, « Adolescences et vie privée dans les mondes numériques » (Presses de l'enssib), issu du projet de recherche Adoprivacy : 16 chercheurs ont recueilli les témoignages de 197 jeunes de 12 à 22 ans. Les adolescents se montrent plus attentifs à leur vie privée qu'on ne le croit, mais l'accompagnement parental est très inégal, les filles subissent davantage de cyberviolences et les interventions ponctuelles en classe sont jugées stigmatisantes. L'ouvrage propose microfictions et « enquêtes-créations » pour l'éducation aux médias.",
+      "resume": {
+        "q": "Comment les adolescents gèrent-ils leur vie privée en ligne, et que peut faire l'école ?",
+        "m": "Recension engagée d'un ouvrage issu du projet Adoprivacy (16 chercheurs, 6 laboratoires, 11 établissements, 197 jeunes de 12 à 22 ans, approche qualitative).",
+        "r": "Environ trois quarts des 15-17 ans ont au moins six comptes ; 51 % des filles ont ouvert un compte TikTok avant 13 ans. Les jeunes déploient des stratégies de protection ; la fracture numérique est surtout une fracture d'accompagnement. Les cyberviolences visent davantage les filles, notamment de milieux populaires, et les jeunes se tournent rarement vers un adulte. Les interventions ponctuelles d'intervenants extérieurs sont jugées répétitives ; les professeurs documentalistes et une pédagogie active sont appréciés.",
+        "p": "Pour toute action d'éducation au numérique : préférer des activités actives et réflexives (dilemmes, études de cas réels, productions) aux séances ponctuelles de prévention, et former les intervenants, y compris au droit."
+      },
+      "addedAt": "2026-12-04T03:31:37+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "cahiers-2026-presidentielle-ecole-pauvrete",
+      "type": "article",
+      "lang": "fr",
+      "theme": "politiques",
+      "date": "2026-12-02",
+      "title": "Présidentielle 2027 : école et pauvreté, un sujet invisibilisé",
+      "authors": "Jean-Pierre Véran",
+      "source": "Les Cahiers pédagogiques",
+      "url": "https://www.cahiers-pedagogiques.com/article/presidentielle-2027-ecole-et-pauvrete-un-sujet-invisibilise",
+      "abstract": "L'auteur a passé au crible les programmes éducatifs de neuf candidats déclarés à l'élection présidentielle de 2027 à partir de six mots-clés (exclusion, inégalité, mixité sociale, pauvreté, précarité, ségrégation). Trois programmes n'en contiennent aucun, et la plupart traitent l'école comme neutre, en misant sur la mixité ou le libre choix sans interroger les savoirs enseignés. Il plaide pour une « égale dignité des savoirs » et met en garde contre les logiques de marché.",
+      "resume": {
+        "q": "Les candidats à la présidentielle 2027 parlent-ils du lien entre école et pauvreté ?",
+        "m": "Analyse qualitative par recherche de six mots-clés dans les programmes de neuf candidats, mise en regard des objectifs de développement durable de l'ONU et de deux dossiers de revues de 2026 consacrés à « école et pauvreté ».",
+        "r": "Trois programmes n'utilisent aucun des six termes. Les propositions vont du conditionnement des aides au privé à la mixité sociale jusqu'au chèque-éducation et au libre choix des familles. Selon l'auteur, la plupart des candidats supposent l'école neutre et n'interrogent pas la sélection des savoirs ; il cite l'exemple suédois des années 1990 pour illustrer les risques du choix par le marché.",
+        "p": "Éclairage de contexte : rappelle que les inégalités sociales pèsent sur les parcours et que la nature des savoirs valorisés (généraux contre pratiques ou professionnels) est aussi un levier, une question qui concerne directement la formation professionnelle."
+      },
+      "addedAt": "2026-12-04T03:31:37+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "cafe-2026-decrochage-delahaye-weixler",
+      "type": "article",
+      "lang": "fr",
+      "theme": "politiques",
+      "date": "2026-11-30",
+      "title": "« Refuser la fatalité » : réduire le décrochage, c'est changer l'École",
+      "authors": "Djéhanne Gani",
+      "source": "Le Café pédagogique",
+      "url": "https://www.cafepedagogique.net/2026/11/30/refuser-la-fatalite-reduire-le-decrochage-cest-changer-lecole/",
+      "abstract": "Entretien avec Jean-Paul Delahaye et Frédérique Weixler, inspecteurs généraux honoraires, à l'occasion de la réédition de leur ouvrage sur le décrochage scolaire (Berger-Levrault, 2026). Ils décrivent le décrochage comme un processus multifactoriel et réversible, lié aux inégalités sociales, et plaident pour une prévention précoce : transitions accompagnées, évaluation qui encourage, coopération plutôt que compétition, climat scolaire apaisé. Ils notent un ralentissement des progrès depuis 2023.",
+      "resume": {
+        "q": "Comment comprendre et réduire le décrochage scolaire ?",
+        "m": "Entretien avec deux inspecteurs généraux honoraires, auteurs d'un ouvrage de référence réédité, s'appuyant sur des rapports institutionnels et des travaux de recherche (Yves Reuter notamment).",
+        "r": "Le décrochage est un processus (désengagement, absentéisme, perte d'intérêt) autant qu'un résultat, sans profil type, et réversible. Il touche davantage les jeunes de milieux populaires, surtout les garçons ; sans diplôme, le risque de chômage est environ deux fois plus élevé qu'avec le bac. Les leviers : prévention précoce, transitions accompagnées, évaluation motivante, coopération, travail en équipe, lien avec les familles. Les progrès ralentissent depuis 2023.",
+        "p": "Transposable à la formation d'adultes : repérer tôt les signes de désengagement, soigner les transitions entre modules et utiliser une évaluation qui encourage plutôt qu'elle ne décourage."
+      },
+      "addedAt": "2026-12-04T03:31:37+01:00",
       "by": "veille"
     }
   ]
