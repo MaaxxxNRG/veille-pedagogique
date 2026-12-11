@@ -1,6 +1,6 @@
 {
-  "lastRun": "2026-12-04T03:31:37+01:00",
-  "note": "Semaine du 27 novembre au 4 décembre 2026 : 13 nouveautés",
+  "lastRun": "2026-12-11T03:24:16+01:00",
+  "note": "Semaine du 4 au 11 décembre 2026 : 18 nouveautés",
   "items": [
     {
       "id": "contractor-reyes-2026",
@@ -1282,6 +1282,429 @@
         "p": "Transposable à la formation d'adultes : repérer tôt les signes de désengagement, soigner les transitions entre modules et utiliser une évaluation qui encourage plutôt qu'elle ne décourage."
       },
       "addedAt": "2026-12-04T03:31:37+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "li-2026-tutor-llm-engagement",
+      "type": "paper",
+      "lang": "en",
+      "theme": "ia",
+      "date": "2026-12-09",
+      "title": "Optimizing Tutor LLMs for Pedagogy While Maintaining Student Engagement",
+      "authors": "Xueyan Li, Jakub Macina, Jonas Geiping, Mrinmaya Sachan",
+      "source": "arXiv preprint 2612.14193 (cs.LG)",
+      "url": "https://arxiv.org/abs/2612.14193",
+      "abstract": "LLM tutors are usually trained by reinforcement learning against simulated students who always cooperate, so they tend to hand over the solution as soon as a learner disengages. The authors instead train tutors against a user model that imitates real learners, who can lose interest and quit, and combine a learning reward with an engagement reward. The resulting tutors reach higher judged learning than previous tutor models while leaking fewer solutions; two open-source math tutors are released, and the abstract reports no numerical results.",
+      "resume": {
+        "q": "Comment entraîner un tuteur IA à rester pédagogue (ne pas donner la réponse) sans perdre l'attention d'apprenants qui peuvent décrocher ?",
+        "m": "Entraînement par renforcement de modèles de langage face à un « élève simulé » qui imite de vrais utilisateurs, capable de se lasser et d'abandonner, avec une double récompense : apprentissage et engagement. Évaluation par simulation, pas avec de vrais élèves.",
+        "r": "L'engagement apparaît comme une condition de l'apprentissage, car il permet des échanges plus longs où l'apprentissage se produit dans les derniers tours. Les tuteurs obtenus atteignent un apprentissage estimé supérieur aux modèles antérieurs tout en divulguant moins de solutions. Aucun chiffre n'est donné dans le résumé disponible.",
+        "p": "Pour un dispositif avec tuteur IA, vérifier comment il réagit quand l'apprenant se démotive : un outil qui « lâche » la réponse pour garder l'apprenant court-circuite l'effort d'apprentissage."
+      },
+      "vulga": "Un tuteur IA doit-il donner la réponse quand l'élève s'ennuie ? Jusqu'ici, ces tuteurs étaient entraînés face à des élèves virtuels toujours dociles ; face à un vrai élève qui décroche, ils cédaient et livraient la solution. C'est comme un moniteur d'auto-école qui prendrait le volant dès que l'élève soupire. Les chercheurs ont entraîné leurs tuteurs face à des élèves simulés plus réalistes, qui peuvent abandonner, en récompensant à la fois l'apprentissage et le maintien de l'intérêt. Résultat : des tuteurs qui gardent l'élève dans l'échange sans donner la réponse. Limite : prépublication non relue, testée sur des élèves simulés et non réels.",
+      "trad": {
+        "titre": "Optimiser les tuteurs fondés sur des grands modèles de langage (LLM) pour la pédagogie tout en préservant l'engagement des élèves",
+        "resume": "Les tuteurs fondés sur des grands modèles de langage (LLM) sont généralement entraînés par apprentissage par renforcement (reinforcement learning) face à des élèves simulés qui coopèrent toujours, si bien qu'ils ont tendance à livrer la solution dès qu'un apprenant se désengage. Les auteurs entraînent plutôt les tuteurs face à un modèle d'utilisateur qui imite de vrais apprenants, capables de perdre leur intérêt et d'abandonner, et combinent une récompense d'apprentissage et une récompense d'engagement. Les tuteurs obtenus atteignent un apprentissage estimé plus élevé que les modèles de tuteurs précédents tout en divulguant moins de solutions ; deux tuteurs de mathématiques en open source sont publiés, et le résumé ne rapporte aucun résultat chiffré."
+      },
+      "addedAt": "2026-12-11T03:24:16+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "gamachchi-2026-genai-success-factors",
+      "type": "paper",
+      "lang": "en",
+      "theme": "ia",
+      "date": "2026-12-09",
+      "title": "Critical Success Factors in Generative AI Implementation in Education: A Multi-Vendor Case Study Analysis",
+      "authors": "Anagi Gamachchi, Ruwan Nagahawatta, Chandima Wickramatunga, Chintha Kaluarachchi, Kaushalya Nallaperuma",
+      "source": "arXiv preprint 2612.14118 (cs.CY)",
+      "url": "https://arxiv.org/abs/2612.14118",
+      "abstract": "Which conditions make generative AI deployments in education succeed? The authors coded 78 education case studies published by OpenAI, Anthropic, Microsoft and Google Cloud against 18 success factors from the literature. Impact evaluation, user-centred design and customisation were best supported; three education-specific factors emerged (pedagogical alignment, change management and AI readiness, accessible and equitable deployment), giving a 21-factor framework in three layers, while responsible-implementation factors were reported less consistently.",
+      "resume": {
+        "q": "Quels facteurs font réussir le déploiement de l'IA générative dans les établissements d'enseignement ?",
+        "m": "Codage qualitatif de 78 études de cas éducatives publiées par quatre fournisseurs (OpenAI, Anthropic, Microsoft, Google Cloud), confrontées à 18 facteurs clés de succès issus de la littérature, avec analyses de sensibilité.",
+        "r": "Les facteurs les mieux étayés sont l'évaluation d'impact, la conception centrée utilisateur et la personnalisation. Trois facteurs propres à l'éducation émergent : alignement pédagogique, conduite du changement et préparation à l'IA, déploiement accessible et équitable. Le cadre final compte 21 facteurs en trois couches ; les facteurs de mise en œuvre responsable sont moins souvent documentés.",
+        "p": "Grille utile pour cadrer un projet d'IA en formation : partir de l'alignement pédagogique et prévoir l'évaluation d'impact dès le départ. À lire avec prudence, car les cas proviennent des fournisseurs eux-mêmes."
+      },
+      "vulga": "Qu'est-ce qui fait réussir un projet d'IA générative dans une école ou une université ? Les auteurs ont passé au crible 78 retours d'expérience publiés par quatre grands éditeurs d'IA. Un peu comme on lirait des dizaines de témoignages de rénovation pour comprendre ce qui distingue un chantier réussi : bien mesurer le résultat, partir des besoins des utilisateurs, adapter l'outil. Ils ajoutent trois ingrédients propres à l'éducation : coller aux objectifs pédagogiques, accompagner le changement et garantir l'accès à tous. Limite : les cas sont publiés par les vendeurs, qui mettent surtout en avant leurs succès ; prépublication non relue.",
+      "trad": {
+        "titre": "Facteurs clés de succès (critical success factors) de la mise en œuvre de l'IA générative en éducation : analyse d'études de cas de plusieurs fournisseurs",
+        "resume": "Quelles conditions font réussir les déploiements d'IA générative en éducation ? Les auteurs ont codé 78 études de cas éducatives publiées par OpenAI, Anthropic, Microsoft et Google Cloud au regard de 18 facteurs de succès issus de la littérature. L'évaluation d'impact, la conception centrée sur l'utilisateur et la personnalisation étaient les mieux étayées ; trois facteurs propres à l'éducation ont émergé (alignement pédagogique, conduite du changement et préparation à l'IA, déploiement accessible et équitable), ce qui donne un cadre de 21 facteurs en trois couches, tandis que les facteurs de mise en œuvre responsable étaient rapportés de façon moins constante."
+      },
+      "addedAt": "2026-12-11T03:24:16+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "coe-2026-resolution-educateurs-ia",
+      "type": "report",
+      "lang": "fr",
+      "theme": "ia",
+      "date": "2026-12-04",
+      "title": "Donner les moyens d'agir aux professionnel·les de l'éducation pour une Europe démocratique à l'ère du numérique — Résolution MED-27(2026)06",
+      "authors": "Conseil de l'Europe, 27e Conférence permanente des ministres de l'Éducation",
+      "source": "Conseil de l'Europe (Podgorica, 3-4 décembre 2026)",
+      "url": "https://rm.coe.int/med-27-2026-06-resolution-fr/48802f189c",
+      "abstract": "Adoptée le 4 décembre 2026, cette résolution des ministres de l'Éducation du Conseil de l'Europe fixe les priorités 2027-2030. Sur l'IA, elle pose que les outils doivent soutenir et non remplacer l'expertise des enseignants, exige des preuves indépendantes avant tout déploiement à grande échelle, maintient la décision finale chez un éducateur qualifié et prévoit pour les enseignants un droit de refuser certains outils sans pénalité, une formation pratique à l'IA et un droit à la déconnexion.",
+      "resume": {
+        "q": "Quel cadre commun les ministres européens de l'Éducation fixent-ils pour l'usage de l'IA et du numérique par les professionnels de l'éducation ?",
+        "m": "Résolution intergouvernementale adoptée à l'issue de la 27e Conférence permanente des ministres de l'Éducation ; texte de principes et d'engagements, pas une étude.",
+        "r": "L'IA doit soutenir, non remplacer, l'expertise enseignante. Des preuves indépendantes, solides et proportionnées sont exigées avant tout déploiement à grande échelle et conditionnent les achats, avec des audits réguliers. Un éducateur qualifié garde la décision finale quand des résultats automatisés éclairent l'enseignement ; les systèmes doivent prévenir discriminations et biais de genre. Les enseignants obtiennent un mécanisme transparent de refus d'outils sans sanction, une formation pratique à l'IA et un droit à la déconnexion ; les outils doivent alléger la charge administrative.",
+        "p": "Une base de référence pour rédiger une charte d'usage de l'IA en formation : humain dans la boucle, preuves avant généralisation, formation des formateurs, liberté de ne pas utiliser un outil."
+      },
+      "vulga": "Comment encadrer l'arrivée de l'IA dans le travail des enseignants ? Les ministres de l'Éducation des pays du Conseil de l'Europe viennent d'adopter des principes communs. L'idée ressemble au code de la route pour les aides à la conduite : l'assistant peut aider, mais c'est toujours le conducteur qui décide. Concrètement : prouver qu'un outil fonctionne avant de le généraliser, laisser le dernier mot à un professionnel, former les enseignants à l'IA, leur permettre de refuser un outil sans être pénalisés et protéger leur droit à la déconnexion. Limite : c'est une déclaration d'intention, non contraignante, dont l'application dépendra de chaque pays.",
+      "addedAt": "2026-12-11T03:24:16+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "chowdhury-2026-handwritten-exam-grading",
+      "type": "paper",
+      "lang": "en",
+      "theme": "evaluation",
+      "date": "2026-12-10",
+      "title": "Automated Rubric-Based Grading of Handwritten Programming Examinations with Multimodal LLMs",
+      "authors": "Bedar Baksh Chowdhury, Khondker Bin Yamin, Md. Fahim Arefin",
+      "source": "arXiv preprint 2612.13946 (cs.CY)",
+      "url": "https://arxiv.org/abs/2612.13946",
+      "abstract": "Can multimodal LLMs grade scanned handwritten exams against a rubric? On 48 scripts from a first-year programming course (92 rubric criteria), three models grading the pages directly agreed well with the instructor (ICC 0.81 to 0.995) but each had a systematic offset of up to about 3 marks out of 60. A two-stage pipeline that first transcribed the handwriting reached only moderate agreement (ICC 0.56), because about 13% of answers were lost or misassigned; when the three direct graders agreed unanimously they were within one mark of the instructor in 99% of cases.",
+      "resume": {
+        "q": "Des modèles d'IA multimodaux peuvent-ils corriger des copies d'examen manuscrites à partir d'une grille critériée ?",
+        "m": "48 copies d'un examen de programmation de première année, évaluées sur 92 critères. Trois modèles corrigent directement les copies scannées ; une chaîne en deux étapes transcrit d'abord l'écriture puis corrige. Comparaison avec la note de l'enseignant.",
+        "r": "Correction directe : accord bon à excellent avec l'enseignant (ICC de 0,81 à 0,995), mais chaque modèle a un biais systématique, de 2,8 points en dessous à 2,7 points au-dessus sur 60. Chaîne en deux étapes : accord modéré (ICC 0,56), car environ 13 % des réponses sont perdues ou rattachées à la mauvaise question ; sans ces échecs, l'ICC monte à 0,92. Quand les trois modèles concordent, ils sont à un point près de l'enseignant dans 99 % des cas ; le désaccord entre chaînes repère les erreurs de transcription (AUC 0,94).",
+        "p": "Une correction assistée par IA peut servir de premier passage, à condition de garder une grille précise, de contrôler les biais systématiques et de faire relire les copies où les modèles divergent."
+      },
+      "vulga": "Une IA peut-elle corriger des copies manuscrites aussi bien qu'un enseignant ? Sur 48 copies d'examen de programmation, trois IA ont noté directement les pages scannées à l'aide d'une grille détaillée. Elles s'accordent bien avec l'enseignant, mais chacune a sa « main » : l'une note un peu trop sévèrement, l'autre un peu trop généreusement, comme des correcteurs humains. Quand on passe d'abord par une étape de transcription de l'écriture, environ une réponse sur huit se perd en route. Quand les trois IA tombent d'accord, elles sont presque toujours à un point de l'enseignant. Limite : un seul cours, peu de copies, prépublication non relue.",
+      "trad": {
+        "titre": "Notation automatisée sur grille critériée (rubric) d'examens de programmation manuscrits avec des grands modèles de langage multimodaux",
+        "resume": "Les grands modèles de langage (LLM) multimodaux peuvent-ils noter des examens manuscrits scannés à l'aide d'une grille critériée (rubric) ? Sur 48 copies d'un cours de programmation de première année (92 critères), trois modèles notant directement les pages ont montré un bon accord avec l'enseignant (ICC de 0,81 à 0,995), mais chacun présentait un décalage systématique pouvant atteindre environ 3 points sur 60. Une chaîne en deux étapes qui transcrivait d'abord l'écriture n'a atteint qu'un accord modéré (ICC 0,56), car environ 13 % des réponses étaient perdues ou mal attribuées ; lorsque les trois correcteurs directs étaient unanimes, ils se situaient à un point près de l'enseignant dans 99 % des cas."
+      },
+      "addedAt": "2026-12-11T03:24:16+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "meng-2026-evidence-student-judgment",
+      "type": "paper",
+      "lang": "en",
+      "theme": "evaluation",
+      "date": "2026-12-08",
+      "title": "What Counts as Evidence of Student Judgment? A Four-Year Longitudinal Study of Instructor–Student Governance and Accountability in AI-Assisted Coursework",
+      "authors": "Yibo Meng, Jinyuan Zhan, Ruiqi Chen, Yancheng Zhang, Peilin Yang, Huidi Lu, Hongkai Chen",
+      "source": "arXiv preprint 2612.09002 (cs.HC)",
+      "url": "https://arxiv.org/abs/2612.09002",
+      "abstract": "Do course rules, AI-use disclosures and process logs still show what students understand once they use generative AI? Over four annual interview waves (2023 to 2026) with 21 university instructors in mainland China, 18 of whom took part in all waves, most moved from resistance to selective accommodation and then renewed concern. By the last wave, students chained several AI models to produce, check and revise work that was accurate and compliant but hid their own reasoning, widening the gap between traceable AI use and assessable understanding.",
+      "resume": {
+        "q": "Les règles d'usage, déclarations d'usage de l'IA et traces de travail permettent-elles encore d'évaluer ce que les étudiants comprennent vraiment ?",
+        "m": "Étude qualitative longitudinale : entretiens annuels sur quatre vagues (octobre 2023 à 2026) avec 21 enseignants universitaires en Chine continentale, dont 18 ont participé aux quatre vagues.",
+        "r": "12 des 18 enseignants passent de la résistance à une acceptation sélective puis à une inquiétude renouvelée ; 3 premiers enthousiastes rejoignent ces inquiétudes, 2 maintiennent des restrictions, 1 juge l'IA hors sujet pour sa discipline. En dernière vague, les étudiants enchaînent plusieurs IA pour produire, vérifier et réviser des travaux exacts et conformes qui masquent leur raisonnement : l'usage de l'IA devient traçable, mais la compréhension n'est plus évaluable.",
+        "p": "Contrôler l'usage de l'IA ne suffit pas à évaluer : il faut concevoir des tâches courtes qui obligent l'apprenant à montrer son jugement (justifier un choix, défendre une décision à l'oral)."
+      },
+      "vulga": "Quand les étudiants utilisent l'IA, comment savoir ce qu'ils ont vraiment compris ? Pendant quatre ans, des chercheurs ont interrogé chaque année les mêmes enseignants d'université en Chine. Au fil du temps, les étudiants ont appris à faire produire, vérifier et corriger leurs devoirs par plusieurs IA en chaîne. Le résultat est propre et respecte les règles, mais c'est comme un plat livré dans une belle assiette : on ne sait pas qui l'a cuisiné. Les auteurs suggèrent d'ajouter des moments où l'étudiant doit montrer son propre jugement. Limite : étude par entretiens, petit échantillon, un seul pays ; prépublication non relue.",
+      "trad": {
+        "titre": "Qu'est-ce qui compte comme preuve du jugement de l'étudiant ? Une étude longitudinale de quatre ans sur la gouvernance et la responsabilité entre enseignants et étudiants dans les travaux réalisés avec l'IA",
+        "resume": "Les règles de cours, les déclarations d'usage de l'IA et les traces de travail montrent-elles encore ce que les étudiants comprennent une fois qu'ils utilisent l'IA générative ? Sur quatre vagues annuelles d'entretiens (2023 à 2026) avec 21 enseignants universitaires de Chine continentale, dont 18 ont participé à toutes les vagues, la plupart sont passés de la résistance à une acceptation sélective, puis à une inquiétude renouvelée. À la dernière vague, les étudiants enchaînaient plusieurs modèles d'IA pour produire, vérifier et réviser des travaux exacts et conformes, mais qui masquaient leur propre raisonnement, ce qui creuse l'écart entre un usage de l'IA traçable et une compréhension évaluable."
+      },
+      "addedAt": "2026-12-11T03:24:16+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "markovich-2026-executive-function-reading",
+      "type": "paper",
+      "lang": "en",
+      "theme": "cognition",
+      "date": "2026-12-07",
+      "title": "Complementary Contributions of Performance-Based and Self-Reported Executive Function to Reading Comprehension in College Students With and Without ADHD",
+      "authors": "Vered Markovich, Tami Katzir, Emanuel Tirosh, Shoshi Dorfberger",
+      "source": "Journal of Intelligence, 14(12), 341",
+      "url": "https://doi.org/10.3390/jintelligence14120341",
+      "abstract": "Do task-based and self-reported measures of executive function each predict reading comprehension? In 140 college students (70 with ADHD, 70 without), controlling for cognitive ability, vocabulary and ADHD status, task measures added 16.6% of explained variance and self-reports a further 11.3%, mainly through the metacognition index of the BRIEF-A questionnaire. Working memory contributed uniquely in all models, and ADHD status did not moderate the associations.",
+      "resume": {
+        "q": "Les mesures des fonctions exécutives par tests et par questionnaire apportent-elles chacune une information utile pour prédire la compréhension en lecture d'étudiants ?",
+        "m": "Étude transversale auprès de 140 étudiants (70 avec TDAH, 70 sans). Tests de mémoire de travail, d'inhibition et de planification, questionnaire d'auto-évaluation BRIEF-A ; contrôle des capacités cognitives, du vocabulaire et du statut TDAH.",
+        "r": "Les tests ajoutent 16,6 % de variance expliquée, l'auto-évaluation 11,3 % de plus, surtout via l'indice de métacognition ; dans l'ordre inverse, 22,2 % puis 5,7 %. La mémoire de travail contribue de façon propre dans tous les cas, l'inhibition seulement avant l'auto-évaluation, la planification jamais. Pas d'effet modérateur du TDAH.",
+        "p": "La capacité à piloter sa propre lecture (métacognition) et la mémoire de travail pèsent sur la compréhension de textes, y compris chez des adultes : guider la lecture de documents denses (objectifs, questions, pauses) est un levier, avec ou sans TDAH."
+      },
+      "vulga": "Qu'est-ce qui aide un étudiant à comprendre ce qu'il lit ? L'étude compare deux façons de mesurer les fonctions exécutives, ces capacités de « chef d'orchestre » du cerveau (garder des infos en tête, résister aux distractions, planifier) : des tests chronométrés et un questionnaire où l'étudiant décrit son fonctionnement au quotidien. Comme pour juger un conducteur, l'examen sur piste et le récit de ses trajets apportent chacun leur part. Ici, les deux comptent, surtout la mémoire de travail et la capacité à surveiller sa propre compréhension. Limite : étude à un seul moment, qui montre des liens et non des causes.",
+      "trad": {
+        "titre": "Contributions complémentaires des fonctions exécutives mesurées par tests et autodéclarées à la compréhension en lecture chez des étudiants avec et sans TDAH (ADHD)",
+        "resume": "Les mesures des fonctions exécutives (executive function) par tâches et par auto-évaluation prédisent-elles chacune la compréhension en lecture ? Chez 140 étudiants (70 avec TDAH, 70 sans), en contrôlant les capacités cognitives, le vocabulaire et le statut TDAH, les mesures par tâches ont ajouté 16,6 % de variance expliquée et les auto-évaluations 11,3 % supplémentaires, principalement via l'indice de métacognition du questionnaire BRIEF-A. La mémoire de travail a contribué de façon spécifique dans tous les modèles, et le statut TDAH n'a pas modéré les associations."
+      },
+      "addedAt": "2026-12-11T03:24:16+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "debruyckere-2026-teacher-education-forgetting",
+      "type": "article",
+      "lang": "en",
+      "theme": "cognition",
+      "date": "2026-12-10",
+      "title": "Learning how to learn: are we forgetting something in teacher education?",
+      "authors": "Pedro De Bruyckere",
+      "source": "From experience to meaning (blog)",
+      "url": "https://theeconomyofmeaning.com/2026/12/10/learning-how-to-learn-are-we-forgetting-something-in-teacher-education/",
+      "abstract": "Pedro De Bruyckere discusses a Norwegian study (Ingebrigtsen and colleagues, Applied Cognitive Psychology) that searched the pedagogy reading lists of the five largest secondary teacher-education programmes, about 1,790 pages, for explanations of spaced practice and retrieval practice. A language model flagged passages and 992 of 9,308 were checked by humans: only 1 passage fully explained spacing and 24 retrieval practice, with no complete explanation of why these strategies work.",
+      "resume": {
+        "q": "Les futurs enseignants apprennent-ils, dans leurs lectures obligatoires, pourquoi la répétition espacée et la pratique de récupération sont efficaces ?",
+        "m": "Billet de blog commentant une étude norvégienne : analyse des lectures de pédagogie des cinq principaux programmes de formation d'enseignants du secondaire (1 790 pages, environ 200 000 mots), repérage par modèle de langage puis vérification humaine de 992 passages sur 9 308.",
+        "r": "Aucune explication complète des deux stratégies : 1 seul passage remplit tous les critères pour l'espacement, 24 pour la récupération. Répéter et tester sont évoqués, mais pas pourquoi espacer ou se remémorer aide à retenir. Limites : seules les lectures de pédagogie (listes de 2022) sont analysées. L'auteur rappelle un constat proche en Flandre et aux Pays-Bas en 2018.",
+        "p": "Ne pas supposer que les formateurs connaissent ces deux stratégies : les expliquer explicitement (pourquoi elles marchent) dans les formations de formateurs et dans les consignes données aux apprenants."
+      },
+      "trad": {
+        "titre": "Apprendre à apprendre : oublions-nous quelque chose dans la formation des enseignants ?",
+        "resume": "Pedro De Bruyckere commente une étude norvégienne (Ingebrigtsen et ses collègues, Applied Cognitive Psychology) qui a cherché, dans les listes de lectures de pédagogie des cinq plus grands programmes de formation des enseignants du secondaire, soit environ 1 790 pages, des explications de la pratique espacée (spaced practice) et de la pratique de récupération (retrieval practice). Un modèle de langage a repéré des passages et 992 sur 9 308 ont été vérifiés par des humains : seul 1 passage expliquait complètement l'espacement et 24 la pratique de récupération, sans aucune explication complète de la raison pour laquelle ces stratégies fonctionnent."
+      },
+      "addedAt": "2026-12-11T03:24:16+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "psypost-2026-working-memory-skimming",
+      "type": "article",
+      "lang": "en",
+      "theme": "cognition",
+      "date": "2026-12-04",
+      "title": "What eye movements show about reading and memory limits",
+      "authors": "",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/strong-working-memory-helps-readers-skim-texts-more-efficiently/",
+      "abstract": "PsyPost reports a study by Christopher Sanchez and Courtney Powell (Oregon State University, Applied Cognitive Psychology) on how working memory capacity shapes skimming. In a first experiment, 87 students skimmed a 700-word astronomy text in 70 seconds; readers with higher capacity scored better on a 14-question quiz and spread their time more evenly instead of lingering on the opening paragraphs. Eye tracking with 24 participants confirmed the pattern.",
+      "resume": {
+        "q": "La mémoire de travail influence-t-elle la façon dont on survole un texte quand le temps manque ?",
+        "m": "Article de vulgarisation sur une étude en deux expériences : 87 étudiants lisant en survol un texte d'astronomie de 700 mots en 70 secondes, paragraphe par paragraphe, puis 24 participants (capacités hautes et basses) suivis par oculométrie ; quiz de 14 questions.",
+        "r": "Les lecteurs à forte mémoire de travail obtiennent de meilleurs scores, passent moins de temps sur le premier paragraphe et davantage sur les derniers ; presque tous s'attardent sur les premiers paragraphes. L'oculométrie confirme ce profil. Limites citées : un seul texte, quiz de rappel factuel, connaissances préalables non contrôlées.",
+        "p": "En formation, beaucoup d'adultes survolent les documents : placer l'essentiel au début, structurer avec des intertitres et donner des questions de guidage aide ceux qui répartissent moins bien leur attention."
+      },
+      "trad": {
+        "titre": "Ce que les mouvements des yeux révèlent de la lecture et des limites de la mémoire",
+        "resume": "PsyPost présente une étude de Christopher Sanchez et Courtney Powell (Oregon State University, Applied Cognitive Psychology) sur la façon dont la capacité de mémoire de travail (working memory capacity) influence la lecture en survol (skimming). Dans une première expérience, 87 étudiants ont survolé un texte d'astronomie de 700 mots en 70 secondes ; les lecteurs à plus forte capacité ont obtenu de meilleurs scores à un quiz de 14 questions et ont réparti leur temps de façon plus équilibrée au lieu de s'attarder sur les premiers paragraphes. Un suivi oculaire (eye tracking) auprès de 24 participants a confirmé ce schéma."
+      },
+      "addedAt": "2026-12-11T03:24:16+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "gilbert-2026-offloading-memories",
+      "type": "article",
+      "lang": "en",
+      "theme": "cognition",
+      "date": "2026-12-09",
+      "title": "Offloading memories into technology can delete them from your brain: why this might be good for you",
+      "authors": "Sam Gilbert",
+      "source": "The Conversation (republié par Yahoo News UK)",
+      "url": "https://uk.news.yahoo.com/offloading-memories-technology-delete-them-154529910.html",
+      "abstract": "UCL cognitive neuroscientist Sam Gilbert reviews research on cognitive offloading, storing information in notes, devices or reminders rather than in memory. He highlights his lab's brain-imaging study of 36 participants, in which memory traces weakened when people relied on a digital reminder, and argues this can free limited capacity for new information. He calls fears of AI-induced 'brain rot' premature and asks for research on the skills people actually want to keep.",
+      "resume": {
+        "q": "Confier ses souvenirs à la technologie (notes, rappels, photos) nuit-il à la mémoire ?",
+        "m": "Tribune d'un chercheur en neurosciences cognitives (UCL) qui fait le point sur la recherche sur le délestage cognitif, dont une étude d'imagerie de son laboratoire (36 participants, Scientific Reports).",
+        "r": "Quand on s'appuie sur un rappel numérique, la trace en mémoire s'affaiblit jusqu'à devenir indétectable dans l'étude d'imagerie. Selon l'auteur, ce n'est pas forcément nuisible : la mémoire à court terme étant limitée, délester les détails banals libère de la place. Il juge prématurée la crainte d'un « pourrissement cérébral » dû à l'IA, l'étude souvent citée n'étant pas relue par des pairs, et appelle à étudier les compétences qu'on souhaite conserver.",
+        "p": "En formation, distinguer ce qui peut être délégué à un aide-mémoire ou à un outil (procédures rares) de ce qui doit être appris et retenu (savoirs de base, raisonnement), et concevoir la pratique en conséquence."
+      },
+      "trad": {
+        "titre": "Délester ses souvenirs dans la technologie peut les effacer du cerveau : pourquoi cela pourrait vous être bénéfique",
+        "resume": "Le chercheur en neurosciences cognitives Sam Gilbert (UCL) fait le point sur la recherche consacrée au délestage cognitif (cognitive offloading), qui consiste à stocker des informations dans des notes, des appareils ou des rappels plutôt qu'en mémoire. Il met en avant une étude d'imagerie cérébrale de son laboratoire auprès de 36 participants, dans laquelle les traces mnésiques s'affaiblissaient lorsque les personnes s'appuyaient sur un rappel numérique, et soutient que cela peut libérer une capacité limitée pour de nouvelles informations. Il juge prématurées les craintes d'un « pourrissement cérébral » (brain rot) induit par l'IA et appelle à étudier les compétences que les gens souhaitent réellement conserver."
+      },
+      "addedAt": "2026-12-11T03:24:16+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "sozio-2026-process-worked-examples-teachers",
+      "type": "paper",
+      "lang": "en",
+      "theme": "charge",
+      "date": "2026-12-10",
+      "title": "How Pre-Service and Practising Teachers with Different Levels of Prior Knowledge Engage with Process-Oriented Worked Examples in Assessing Substantive Communication: An Exploratory Mixed-Methods Study in an Ill-Structured Learning Domain",
+      "authors": "Gerry Sozio, Shirley Agostinho, Sharon Tindall-Ford, Fred Paas, Brendan Bentley",
+      "source": "Education Sciences, 16(12), 2130",
+      "url": "https://doi.org/10.3390/educsci16122130",
+      "abstract": "This exploratory mixed-methods study with 11 pre-service and practising teachers compared worked examples that explain the reasoning (process-oriented), examples that only show the answer (product-oriented) and no example, on an ill-structured task: judging 'substantive communication' in a filmed lesson. Descriptively, process-oriented examples went with the highest task scores and the lowest self-rated mental effort (4.33 out of 9, versus 5.19 and 6.13), and 9 of 11 participants preferred them, although long annotations sometimes narrowed attention.",
+      "resume": {
+        "q": "Des exemples résolus qui explicitent le raisonnement aident-ils des enseignants à juger une situation complexe et peu structurée (la qualité des échanges dans une leçon filmée) ?",
+        "m": "Étude exploratoire à méthodes mixtes en trois phases avec 11 participants (5 futurs enseignants, 6 enseignants en poste) : exemples « processus » (avec justification), exemples « produit » (réponse seule) ou contrôle ; vidéo de 7 min 45 s, quatre tâches, échelles d'effort mental sur 9 points, entretiens.",
+        "r": "Résultats descriptifs seulement : scores les plus élevés avec les exemples processus (11,67 contre 9,13 et 7,50 selon les groupes) et effort mental le plus faible (4,33 contre 5,19 et 6,13). 9 participants sur 11 préfèrent les exemples processus ; les justifications aident à vérifier son jugement, mais des annotations longues peuvent restreindre l'attention. Limites : très petits groupes, connaissances préalables mal réparties, une seule vidéo.",
+        "p": "Pour former à l'observation ou à l'évaluation de situations complexes, montrer des exemples commentés qui explicitent le « pourquoi » du jugement, en gardant des annotations courtes."
+      },
+      "vulga": "Comment apprendre à juger une situation floue, par exemple la qualité des échanges dans une classe ? Les chercheurs ont testé des « exemples résolus », c'est-à-dire des cas déjà traités montrés comme modèles, auprès de 11 enseignants. Certains exemples expliquaient le raisonnement, d'autres donnaient seulement la réponse. C'est la différence entre une recette qui dit « cuire 20 minutes » et une recette qui explique pourquoi. Les exemples avec explications semblent mieux aider et demander moins d'effort mental, et presque tous les participants les préfèrent. Limite : étude exploratoire sur 11 personnes, sans test statistique ; elle suggère une piste, elle ne prouve rien.",
+      "trad": {
+        "titre": "Comment des enseignants en formation et en exercice, aux connaissances préalables différentes, utilisent des exemples résolus orientés processus (process-oriented worked examples) pour évaluer la communication substantielle : une étude exploratoire à méthodes mixtes dans un domaine d'apprentissage peu structuré",
+        "resume": "Cette étude exploratoire à méthodes mixtes menée auprès de 11 enseignants en formation et en exercice a comparé des exemples résolus qui expliquent le raisonnement (orientés processus), des exemples qui ne montrent que la réponse (orientés produit) et l'absence d'exemple, sur une tâche peu structurée : juger la « communication substantielle » dans une leçon filmée. De manière descriptive, les exemples orientés processus allaient de pair avec les scores les plus élevés et l'effort mental autodéclaré le plus faible (4,33 sur 9, contre 5,19 et 6,13), et 9 participants sur 11 les ont préférés, même si de longues annotations restreignaient parfois l'attention."
+      },
+      "addedAt": "2026-12-11T03:24:16+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "cafe-2026-helio-canope-ia-formation",
+      "type": "article",
+      "lang": "fr",
+      "theme": "adultes",
+      "date": "2026-12-04",
+      "title": "Hélio : Canopé mise sur l'IA pour former les enseignants",
+      "authors": "Julien Cabioch",
+      "source": "Le Café pédagogique",
+      "url": "https://www.cafepedagogique.net/2026/12/04/helio-canope-mise-sur-lia-pour-former-les-enseignants/",
+      "abstract": "Réseau Canopé a présenté à Educatech Expo Hélio, un agent conversationnel qui compose des parcours de formation continue personnalisés pour les enseignants à partir de plus de 1 400 ressources existantes. Conçu avec la DNE et la Dgesco et adossé à l'API interministérielle Albert, il est en version bêta avant un lancement prévu en mars 2027. L'article reste sceptique : l'outil reconditionne surtout des contenus existants et n'intègre pas, pour l'instant, de formation en présentiel.",
+      "resume": {
+        "q": "Un agent conversationnel peut-il devenir la porte d'entrée de la formation continue des enseignants ?",
+        "m": "Article de presse spécialisée sur la présentation de l'outil Hélio par Réseau Canopé, avec les propos de son directeur général et les chiffres d'un baromètre BVA-Canopé 2025.",
+        "r": "Hélio construit des parcours personnalisés à partir de plus de 1 400 ressources (vidéos, podcasts, webinaires, parcours Magistère) ; bêta en cours, lancement prévu en mars 2027, retours après formation et espace personnel annoncés. Le besoin cité : 61 % des enseignants ont un projet de formation, ils y consacrent 2 à 4 heures par mois, et environ un tiers utilisent l'IA générative au moins une à deux fois par semaine. Critique : surtout un reconditionnement de l'existant, sans présentiel pour l'instant.",
+        "p": "Exemple concret d'IA utilisée comme « conseiller de parcours » plutôt que comme formateur : intéressant pour penser la personnalisation d'un catalogue, à condition que la qualité des ressources et l'accompagnement humain suivent."
+      },
+      "addedAt": "2026-12-11T03:24:16+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "ifop-medef-2026-formation-entreprise",
+      "type": "article",
+      "lang": "fr",
+      "theme": "adultes",
+      "date": "2026-12-08",
+      "title": "Formation en entreprise : le Medef demande un avantage fiscal, l'accès reste inégal",
+      "authors": "Agnès C.",
+      "source": "Economie Matin",
+      "url": "https://www.economiematin.fr/formation-entreprise-sondage-ifop-medef-competences-decembre-2026",
+      "abstract": "L'article présente un sondage Ifop pour le Medef mené par téléphone du 9 au 27 novembre 2026 auprès de 405 dirigeants d'entreprises de 10 salariés et plus. Les dirigeants citent d'abord les collègues, managers et tuteurs (58 %) et la pratique quotidienne du métier (57 %) comme sources de compétences ; pour investir davantage, ils évoquent la simplification (25 %) et un avantage fiscal (22 %). L'article rappelle que l'accès à la formation reste très inégal selon la taille de l'entreprise.",
+      "resume": {
+        "q": "Comment les dirigeants d'entreprise voient-ils le développement des compétences de leurs salariés et ce qui les ferait investir davantage ?",
+        "m": "Article de presse économique sur un sondage Ifop pour le Medef (405 dirigeants d'entreprises de 10 salariés et plus, interrogés par téléphone du 9 au 27 novembre 2026), complété par des données de la Dares.",
+        "r": "58 % des dirigeants citent les collègues, managers et tuteurs et 57 % la pratique quotidienne comme sources de compétences ; 25 % citent la simplification et 22 % un avantage fiscal comme leviers d'investissement. Selon la Dares (2024, provisoire), 22 % des salariés des entreprises de moins de 50 salariés ont suivi une formation formelle, contre 71 % dans celles de 1 000 salariés et plus. Pas de marge d'erreur indiquée.",
+        "p": "Confirme le poids de l'apprentissage en situation de travail aux yeux des employeurs : un argument pour concevoir des dispositifs qui outillent tuteurs et managers (AFEST, compagnonnage) plutôt que seulement des sessions formelles."
+      },
+      "addedAt": "2026-12-11T03:24:16+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "asker-2026-facility-finance-reforms",
+      "type": "paper",
+      "lang": "en",
+      "theme": "politiques",
+      "date": "2026-12-09",
+      "title": "The Impact of School Facility Finance Reforms on the Distribution of School Spending and Educational Attainment",
+      "authors": "Erdal Asker, Eric Brunner, David Schwegman",
+      "source": "EdWorkingPapers (Annenberg Institute), 26-1675",
+      "url": "https://doi.org/10.26300/4ndt-0p48",
+      "abstract": "The authors compare three kinds of US school finance reform: those targeting operating budgets, those targeting buildings and equipment, and those changing both at once. Using an event-study design on American Community Survey data, they find that all three raised high-school graduation, with the largest effects for simultaneous reforms, which also produced significantly larger gains in two- and four-year college completion, consistent with instructional and capital spending complementing each other.",
+      "resume": {
+        "q": "Financer les bâtiments scolaires, le fonctionnement, ou les deux à la fois : quel effet sur la réussite des élèves ?",
+        "m": "Analyse en étude d'événements (event study) des réformes de financement scolaire aux États-Unis, à partir des données de l'American Community Survey.",
+        "r": "Les trois types de réformes augmentent le taux d'obtention du diplôme de fin de secondaire ; les réformes simultanées ont les effets les plus forts et produisent aussi des gains nettement plus importants d'achèvement d'études supérieures courtes et longues. Les tailles d'effet ne sont pas précisées dans le résumé disponible.",
+        "p": "Les moyens pédagogiques et les conditions matérielles se renforcent mutuellement : investir dans un dispositif de formation sans les lieux et équipements adaptés (ou l'inverse) limite les bénéfices."
+      },
+      "vulga": "Vaut-il mieux financer les salles de classe ou les enseignants ? Cette étude américaine compare des réformes qui ont donné plus d'argent pour le fonctionnement, pour les bâtiments, ou pour les deux. Toutes améliorent la réussite au diplôme de fin de lycée, mais c'est en finançant les deux à la fois que l'effet est le plus fort, jusqu'à plus d'études supérieures terminées. C'est comme une cuisine : un bon chef dans une cuisine délabrée, ou du matériel neuf sans cuisinier, ne donnent pas le même résultat que les deux réunis. Limite : document de travail non encore publié en revue, contexte américain.",
+      "trad": {
+        "titre": "L'impact des réformes du financement des bâtiments scolaires sur la répartition des dépenses scolaires et le niveau d'études atteint",
+        "resume": "Les auteurs comparent trois types de réformes du financement scolaire aux États-Unis : celles qui ciblent les budgets de fonctionnement, celles qui ciblent les bâtiments et les équipements, et celles qui modifient les deux à la fois. À l'aide d'une étude d'événements (event study) sur les données de l'American Community Survey, ils constatent que les trois ont augmenté l'obtention du diplôme de fin d'études secondaires, avec les effets les plus importants pour les réformes simultanées, qui ont aussi produit des gains significativement plus élevés d'achèvement d'études supérieures en deux et quatre ans, ce qui est cohérent avec une complémentarité entre dépenses d'enseignement et dépenses d'investissement."
+      },
+      "addedAt": "2026-12-11T03:24:16+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "kuhfeld-lewis-2026-covid-babies",
+      "type": "paper",
+      "lang": "en",
+      "theme": "politiques",
+      "date": "2026-12-09",
+      "title": "COVID Babies: School Readiness and Achievement at Kindergarten Entry",
+      "authors": "Megan Kuhfeld, Karyn Lewis",
+      "source": "EdWorkingPapers (Annenberg Institute), 26-1652",
+      "url": "https://doi.org/10.26300/5nv2-fw39",
+      "abstract": "Children born in 2019 and 2020 were widely expected to start school far behind earlier cohorts. Using parent survey data at age 4 and kindergarten-entry test scores for the 2024-25 and 2025-26 cohorts compared with pre-pandemic classes, the authors find that most parents reported age-appropriate readiness skills and that median math and reading scores matched pre-pandemic levels. However, the lowest-achieving children scored below earlier cohorts, widening the bottom of the distribution.",
+      "resume": {
+        "q": "Les enfants nés pendant la pandémie arrivent-ils à l'école avec un retard généralisé ?",
+        "m": "Données d'enquête auprès des parents sur les compétences à 4 ans et scores aux tests d'entrée au jardin d'enfants (kindergarten) des cohortes 2024-25 et 2025-26, comparés aux cohortes d'avant la pandémie. Taille d'échantillon non précisée dans le résumé disponible.",
+        "r": "La plupart des parents décrivent des compétences adaptées à l'âge, et les scores médians en mathématiques et lecture sont comparables à ceux d'avant la pandémie. En revanche, les élèves les plus faibles obtiennent des scores inférieurs aux cohortes précédentes : le bas de la distribution s'élargit.",
+        "p": "Une moyenne rassurante peut masquer un décrochage des plus fragiles : dans tout bilan de formation, regarder la dispersion et le bas de la distribution, pas seulement la moyenne."
+      },
+      "vulga": "Les bébés du Covid sont-ils arrivés à l'école en retard ? Beaucoup le craignaient. Cette étude américaine compare les résultats à l'entrée en maternelle des enfants nés en 2019-2020 avec ceux des générations précédentes. Pour l'enfant « du milieu », rien n'a changé. Mais les enfants les plus en difficulté sont plus en retard qu'avant. C'est comme une route dont la moyenne de l'état serait correcte, mais dont les nids-de-poule seraient devenus plus profonds. Il faut donc cibler ces poches de besoin plutôt que tout le monde. Limite : document de travail, contexte américain, chiffres détaillés non donnés dans le résumé.",
+      "trad": {
+        "titre": "Les bébés du Covid : préparation à l'école et niveau à l'entrée au jardin d'enfants (kindergarten)",
+        "resume": "On s'attendait largement à ce que les enfants nés en 2019 et 2020 commencent l'école avec un net retard sur les cohortes précédentes. À partir de données d'enquête auprès des parents à l'âge de 4 ans et de scores aux tests d'entrée au jardin d'enfants pour les cohortes 2024-25 et 2025-26, comparés à ceux des classes d'avant la pandémie, les autrices constatent que la plupart des parents ont déclaré des compétences de préparation à l'école (school readiness) adaptées à l'âge et que les scores médians en mathématiques et en lecture correspondaient aux niveaux d'avant la pandémie. Cependant, les enfants les plus faibles ont obtenu des scores inférieurs à ceux des cohortes antérieures, ce qui élargit le bas de la distribution."
+      },
+      "addedAt": "2026-12-11T03:24:16+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "mountjoy-hickman-2026-college-value-added",
+      "type": "paper",
+      "lang": "en",
+      "theme": "politiques",
+      "date": "2026-12-09",
+      "title": "The Returns to College(s): Evaluating College Value-Added",
+      "authors": "Jack Mountjoy, Brent R. Hickman",
+      "source": "EdWorkingPapers (Annenberg Institute), 26-1674",
+      "url": "https://doi.org/10.26300/w0pp-tt69",
+      "abstract": "Are value-added measures of individual colleges credible? Using linked Texas administrative data and quasi-experimental variation from admission cutoffs, the authors show that the most popular measures, which simply average student outcomes by college, overpredict colleges' causal effects on degree completion and earnings by a factor of two. Regression-adjusted measures predict earnings gains accurately but still overpredict degree gains, while stricter measures controlling for applications and admissions predict degree gains well but underpredict earnings gains, a pattern the authors attribute to student self-selection.",
+      "resume": {
+        "q": "Les mesures de « valeur ajoutée » des établissements d'enseignement supérieur reflètent-elles leur effet réel sur la réussite et les revenus des étudiants ?",
+        "m": "Données administratives appariées du Texas et variation quasi expérimentale issue des seuils d'admission, permettant de comparer plusieurs mesures de valeur ajoutée à l'effet causal estimé.",
+        "r": "Les mesures les plus courantes (moyennes des résultats par établissement) surestiment d'un facteur deux l'effet causal sur l'obtention du diplôme et les revenus. Les mesures ajustées par régression prédisent bien les gains de revenus mais surestiment les gains de diplôme ; les mesures tenant compte des candidatures et admissions prédisent bien les diplômes mais sous-estiment les revenus. En cause : l'auto-sélection des étudiants.",
+        "p": "Prudence avec les classements et indicateurs de résultats (taux d'insertion, de réussite) : ils mesurent souvent qui entre dans la formation autant que ce que la formation apporte."
+      },
+      "vulga": "Un établissement dont les diplômés gagnent bien est-il vraiment meilleur ? Pas forcément, montre cette étude texane. Les classements qui comparent simplement les résultats moyens des diplômés exagèrent d'environ deux fois l'effet réel de l'établissement. C'est comme juger un club de sport à la taille de ses basketteurs : il recrute peut-être simplement des joueurs déjà grands. En comparant des étudiants juste au-dessus et juste en dessous des seuils d'admission, les chercheurs isolent ce que l'établissement apporte vraiment. Limite : document de travail fondé sur les données d'un seul État américain.",
+      "trad": {
+        "titre": "Le rendement de l'université (et des universités) : évaluer la valeur ajoutée (value-added) des établissements",
+        "resume": "Les mesures de valeur ajoutée (value-added) des établissements d'enseignement supérieur sont-elles crédibles ? À partir de données administratives appariées du Texas et d'une variation quasi expérimentale issue des seuils d'admission, les auteurs montrent que les mesures les plus répandues, qui se contentent de moyenner les résultats des étudiants par établissement, surestiment d'un facteur deux les effets causaux des établissements sur l'obtention du diplôme et les revenus. Les mesures ajustées par régression prédisent avec précision les gains de revenus mais surestiment encore les gains de diplôme, tandis que des mesures plus strictes, qui contrôlent les candidatures et les admissions, prédisent bien les gains de diplôme mais sous-estiment les gains de revenus, une configuration que les auteurs attribuent à l'auto-sélection des étudiants."
+      },
+      "addedAt": "2026-12-11T03:24:16+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "brookings-2026-bolo-learning-opportunities",
+      "type": "report",
+      "lang": "en",
+      "theme": "politiques",
+      "date": "2026-12-07",
+      "title": "How education systems shape opportunities to learn the skills that matter",
+      "authors": "Modupe Olateju, Kate Anderson, Catherine Hidalgo Jara, Idalia Rodríguez, María de los Angeles Pavez, Nancy Gikandi, Festus Longmatey et al.",
+      "source": "Brookings, Center for Universal Education",
+      "url": "https://www.brookings.edu/articles/education-systems-opportunities-learn-skills-that-matter/",
+      "abstract": "The Breadth of Learning Opportunities study compares, in Chile, Ghana, Kenya and Mexico, what education systems formally prioritise, what stakeholders value and what actually happens in classrooms, using curriculum mapping, classroom observations and surveys. It finds an 'ambition gap': no system covers all learning domains broadly and consistently across grades, some domains receive far less class time than planned, and ambitious curriculum reforms lack funding, materials and time, while teacher-policymaker collaboration is linked to broader learning opportunities.",
+      "resume": {
+        "q": "Les systèmes éducatifs offrent-ils réellement aux élèves l'occasion d'apprendre l'ensemble des compétences qu'ils jugent importantes ?",
+        "m": "Étude à méthodes mixtes convergentes dans quatre pays (Chili, Ghana, Kenya, Mexique) : cartographie des programmes, observations de classe, enquêtes auprès d'enseignants, de chefs d'établissement, de parents et de décideurs. Effectifs non précisés sur la page.",
+        "r": "Un « écart d'ambition » : aucun système ne couvre largement et durablement tous les domaines d'apprentissage, certains recevant bien moins de temps que prévu. Partout, les acteurs placent les compétences socio-émotionnelles, la littératie et la communication, et le bien-être physique parmi les priorités. Les réformes ambitieuses manquent de moyens de mise en œuvre ; la collaboration entre enseignants et décideurs est associée à des opportunités plus larges.",
+        "p": "Rappel utile pour l'ingénierie pédagogique : un référentiel ambitieux ne garantit rien si le temps, les ressources et l'implication des formateurs ne suivent pas ; vérifier l'écart entre programme prescrit et formation réellement délivrée."
+      },
+      "vulga": "Ce que prévoit le programme scolaire est-il ce qui se passe vraiment en classe ? Des chercheurs ont comparé, dans quatre pays, les textes officiels, les priorités des familles et des enseignants, et l'observation des cours. Constat : un « écart d'ambition ». Les programmes promettent beaucoup (compétences sociales, communication, santé), mais le temps et les moyens manquent pour tout couvrir. C'est comme un menu de restaurant très riche dont la cuisine ne peut préparer que quelques plats. Là où enseignants et décideurs travaillent ensemble, l'offre est plus large. Limite : étude surtout qualitative, sans chiffres détaillés sur la page de présentation.",
+      "trad": {
+        "titre": "Comment les systèmes éducatifs façonnent les occasions d'apprendre les compétences qui comptent",
+        "resume": "L'étude Breadth of Learning Opportunities compare, au Chili, au Ghana, au Kenya et au Mexique, ce que les systèmes éducatifs priorisent officiellement, ce que les parties prenantes valorisent et ce qui se passe réellement en classe, à l'aide d'une cartographie des programmes, d'observations de classe et d'enquêtes. Elle met en évidence un « écart d'ambition » (ambition gap) : aucun système ne couvre tous les domaines d'apprentissage de façon large et constante d'un niveau à l'autre, certains domaines reçoivent beaucoup moins de temps de classe que prévu, et les réformes ambitieuses des programmes manquent de financement, de matériel et de temps, tandis que la collaboration entre enseignants et décideurs est associée à des occasions d'apprentissage plus larges."
+      },
+      "addedAt": "2026-12-11T03:24:16+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "hirtt-2026-pisa-inegalites-trompe-loeil",
+      "type": "article",
+      "lang": "fr",
+      "theme": "politiques",
+      "date": "2026-12-05",
+      "title": "PISA 2025: Une baisse des inégalités en trompe-l'oeil !",
+      "authors": "Nico Hirtt",
+      "source": "Skolo (Appel pour une école démocratique)",
+      "url": "https://www.skolo.org/2026/12/05/pisa-2025-une-baisse-des-inegalites-en-trompe-loeil/",
+      "abstract": "Nico Hirtt soutient que la baisse apparente des inégalités sociales dans PISA 2025, saluée notamment en Fédération Wallonie-Bruxelles, tient largement à la refonte de l'indice socio-économique ESCS, que l'OCDE elle-même ne présente pas comme comparable dans le temps. En reconstruisant un indice harmonisé avec les composantes communes à 2022 et 2025, l'écart entre élèves favorisés et défavorisés s'élargit légèrement en moyenne européenne et la baisse observée en FWB passe de 39 à environ 25,5 points.",
+      "resume": {
+        "q": "La baisse des inégalités sociales de résultats observée dans PISA 2025 est-elle réelle ?",
+        "m": "Réanalyse des données PISA par un chercheur militant (APED) : reconstruction d'un indice socio-économique harmonisé entre 2022 et 2025, en s'appuyant sur des travaux de l'Innovamat Research Lab ; focus sur la Fédération Wallonie-Bruxelles (FWB). Article scientifique téléchargeable.",
+        "r": "Avec l'indice officiel, l'écart entre quartiles extrêmes en FWB passe de 126 à 87 points (−39, contre −11 en Flandre). Avec l'indice harmonisé, l'écart s'élargit d'environ 1,5 point en moyenne européenne et la baisse en FWB tombe à environ 25,5 points. Autres artefacts : la part d'élèves sans indice calculable passe de 3,9 % à 10 % (moyenne 376 points), et celle des parents déclarés diplômés du supérieur baisse de 72,2 % à 59,2 %. Limite : indice harmonisé moins riche.",
+        "p": "Avant de conclure qu'un dispositif réduit les écarts, vérifier que l'instrument de mesure n'a pas changé entre deux évaluations : un changement d'indicateur peut créer un progrès en trompe-l'œil."
+      },
+      "addedAt": "2026-12-11T03:24:16+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "cafe-2026-cour-comptes-baisse-demographique",
+      "type": "article",
+      "lang": "fr",
+      "theme": "politiques",
+      "date": "2026-12-07",
+      "title": "Baisse démographique : la Cour des comptes veut faire des économies sur l'École",
+      "authors": "Erwin Canard",
+      "source": "Le Café pédagogique",
+      "url": "https://www.cafepedagogique.net/2026/12/07/baisse-demographique-la-cour-des-comptes-veut-faire-des-economies-sur-lecole/",
+      "abstract": "Le Café pédagogique analyse la note thématique de la Cour des comptes sur l'enseignement scolaire, publiée le 2 décembre 2026. Face à une baisse de 1,67 million d'élèves (−14 %) entre 2025 et 2035, la Cour chiffre des économies possibles de 7,52 à 9,26 milliards d'euros à taille de classe constante et recommande des mesures salariales ciblées, plus d'autonomie des établissements et un directeur d'école doté d'une autorité hiérarchique. L'auteur critique une approche guidée par l'orthodoxie budgétaire.",
+      "resume": {
+        "q": "Que propose la Cour des comptes pour l'École face à la baisse du nombre d'élèves ?",
+        "m": "Article d'analyse critique d'un rapport institutionnel (note thématique de la Cour des comptes du 2 décembre 2026), confirmé par la Banque des Territoires.",
+        "r": "Baisse de 1,67 million d'élèves (−14 %) entre 2025 et 2035 ; budget en hausse de 9,2 % en euros constants entre 2015 et 2025. En 2024, un enseignant avec 15 ans d'ancienneté gagne 11 à 14 % de moins que ses homologues européens selon le niveau ; 18 élèves par enseignant dans le primaire contre 13 dans l'UE. Économies possibles : 7,52 à 9,26 milliards d'euros à taille de classe constante, 5,38 à 7,28 milliards si les classes diminuent. Le journaliste dénonce l'absence de vrai rattrapage salarial et des pistes (bivalence, annualisation) coûteuses pour les enseignants.",
+        "p": "Contexte utile pour anticiper les arbitrages budgétaires à venir dans l'éducation et leurs effets sur les conditions de travail et la formation des enseignants."
+      },
+      "addedAt": "2026-12-11T03:24:16+01:00",
       "by": "veille"
     }
   ]
