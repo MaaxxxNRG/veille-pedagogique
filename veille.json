@@ -1,6 +1,6 @@
 {
-  "lastRun": "2026-12-11T03:24:16+01:00",
-  "note": "Semaine du 4 au 11 décembre 2026 : 18 nouveautés",
+  "lastRun": "2026-12-18T03:23:33+01:00",
+  "note": "Semaine du 11 au 18 décembre 2026 : 13 nouveautés",
   "items": [
     {
       "id": "contractor-reyes-2026",
@@ -1705,6 +1705,311 @@
         "p": "Contexte utile pour anticiper les arbitrages budgétaires à venir dans l'éducation et leurs effets sur les conditions de travail et la formation des enseignants."
       },
       "addedAt": "2026-12-11T03:24:16+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "lyu-2026-ai-learning-modes",
+      "type": "paper",
+      "lang": "en",
+      "theme": "ia",
+      "date": "2026-12-14",
+      "title": "Do AI Learning Modes Improve Learning Outcomes? An Empirical Study in AI Education",
+      "authors": "Wenhan Lyu, Tingting (Rachel) Chung, Yixuan Zhang",
+      "source": "arXiv (cs.HC), preprint 2612.22620",
+      "url": "https://arxiv.org/abs/2612.22620",
+      "abstract": "Two exploratory classroom studies (54 graduate students each, intact cohorts) tested whether Gemini's Guided Learning mode helps students understand neural networks on their own. Guided Learning groups scored higher on the worksheet done with the tool (+13.2 and +14.4 points) but lower on the device-free test that followed: 67.4% vs. 80.5% against an instructor, and 35.4% vs. 51.9% against Gemini's general mode. Because cohorts were not randomized, the gaps may partly reflect differences between groups.",
+      "resume": {
+        "q": "Un mode « apprentissage guidé » d'IA générative aide-t-il vraiment à comprendre, une fois l'outil retiré ?",
+        "m": "Deux études exploratoires en classe, 54 étudiants de master chacune (deux cohortes entières, sans tirage au sort). Prétest, fiche d'exercices de 40 minutes, puis test individuel immédiat sans appareil. Comparaison avec un cours donné par l'enseignant (étude 1), puis avec le mode général de Gemini (étude 2).",
+        "r": "Avec l'outil, le groupe guidé réussit mieux la fiche : 65,4 % contre 52,1 %, puis 84,7 % contre 70,4 %. Sans l'outil, il réussit moins bien le test : 67,4 % contre 80,5 % (g = −0,86), puis 35,4 % contre 51,9 % (g = −1,01).",
+        "p": "Ne pas juger un dispositif avec IA sur les exercices faits avec elle : prévoir une évaluation sans aide, idéalement différée. Garder aussi l'explication par un formateur pour les notions nouvelles."
+      },
+      "vulga": "Réussir un exercice avec une IA, est-ce avoir appris ? C'est un peu comme rouler avec un GPS : on arrive à destination, mais refaire le trajet sans lui est une autre affaire. Ici, des étudiants aidés par le mode « guidé » de Gemini, qui pose des questions et explique par étapes, ont mieux réussi leur fiche d'exercices. Au test sans appareil, ils ont pourtant fait moins bien que les autres. En pratique, vérifiez toujours les acquis sans l'outil. Limite : deux petits groupes de 54 étudiants, non tirés au sort, et aucun test à distance ; l'écart peut venir en partie des cohortes.",
+      "trad": {
+        "titre": "Les modes d'apprentissage de l'IA améliorent-ils les résultats d'apprentissage ? Une étude empirique dans l'enseignement de l'IA",
+        "resume": "Deux études exploratoires en classe (54 étudiants de master chacune, cohortes entières) ont testé si le mode Guided Learning de Gemini aide les étudiants à comprendre seuls les réseaux de neurones (neural networks). Les groupes Guided Learning ont obtenu de meilleurs scores à la fiche d'exercices faite avec l'outil (+13,2 et +14,4 points), mais de moins bons au test sans appareil qui suivait : 67,4 % contre 80,5 % face à un enseignant, et 35,4 % contre 51,9 % face au mode général de Gemini. Les cohortes n'ayant pas été réparties au hasard, les écarts pourraient refléter en partie des différences entre les groupes."
+      },
+      "addedAt": "2026-12-18T03:23:33+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "aishy-2026-genai-first-computing",
+      "type": "paper",
+      "lang": "en",
+      "theme": "ia",
+      "date": "2026-12-13",
+      "title": "When Do Students Turn to GenAI? Help-Seeking, Independent Effort, and Learning Practices in Computing Education",
+      "authors": "Shajnin Haque Aishy, Sajjad Ullah, Ajwad Anwar, Jannatun Noor",
+      "source": "arXiv, preprint 2612.20604",
+      "url": "https://arxiv.org/abs/2612.20604",
+      "abstract": "This mixed-methods study surveyed 80 computing undergraduates at 11 universities in Bangladesh and interviewed 10 students about when they turn to generative AI. The 16 students who open an AI tool first reported lower confidence without it (2.44 vs. 3.36), more perceived skill weakening (3.75 vs. 3.06) and more near-verbatim copying (3.56 vs. 2.69) than the 64 who start another way. Weekly frequency of use, by contrast, was not significantly associated with confidence.",
+      "resume": {
+        "q": "Le moment où l'étudiant se tourne vers l'IA compte-t-il plus que la fréquence à laquelle il l'utilise ?",
+        "m": "Questionnaire auprès de 80 étudiants en informatique de 11 universités du Bangladesh, complété par 10 entretiens. Données déclaratives, échantillon de convenance.",
+        "r": "Les 16 étudiants qui commencent par l'IA se disent moins confiants sans elle (2,44 contre 3,36), sentent davantage leurs compétences s'affaiblir (3,75 contre 3,06) et copient plus avec peu de modifications (3,56 contre 2,69). La fréquence d'usage n'est pas liée significativement à la confiance. Seuls 25 % jugent claires les règles de leurs cours sur l'IA.",
+        "p": "Demander une première tentative personnelle avant l'accès à l'IA, et donner des exemples concrets d'usages acceptés : 53,8 % des répondants en réclament."
+      },
+      "vulga": "Faut-il s'inquiéter de la quantité d'IA utilisée, ou du moment où on l'ouvre ? Pensez aux mots croisés : regarder la solution après avoir cherché n'a pas le même effet que commencer par elle. Dans cette enquête, les étudiants en informatique qui ouvrent l'IA en premier se disent moins sûrs d'eux sans elle et copient davantage. La fréquence d'usage, elle, ne semble pas liée à la confiance. En formation, on peut donc demander un premier essai seul, puis autoriser l'aide. Limite : 80 réponses seulement, dont 16 dans le groupe « IA d'abord », et tout est déclaratif ; rien ne dit ce qui cause quoi.",
+      "trad": {
+        "titre": "Quand les étudiants se tournent-ils vers l'IA générative ? Recherche d'aide, effort autonome et pratiques d'apprentissage dans l'enseignement de l'informatique",
+        "resume": "Cette étude à méthodes mixtes (mixed methods) a interrogé par questionnaire 80 étudiants de licence en informatique dans 11 universités du Bangladesh, et 10 étudiants en entretien, sur le moment où ils se tournent vers l'IA générative. Les 16 étudiants qui ouvrent d'abord un outil d'IA ont déclaré une confiance plus faible sans lui (2,44 contre 3,36), un affaiblissement perçu de leurs compétences plus marqué (3,75 contre 3,06) et davantage de copie quasi à l'identique (3,56 contre 2,69) que les 64 qui commencent autrement. En revanche, la fréquence d'usage hebdomadaire n'était pas significativement associée à la confiance."
+      },
+      "addedAt": "2026-12-18T03:23:33+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "worden-2026-llm-hints-misconception",
+      "type": "paper",
+      "lang": "en",
+      "theme": "evaluation",
+      "date": "2026-12-13",
+      "title": "Is it \"the student\" or \"the misconception\"? Scaling feedback with large language models and examining when it helps",
+      "authors": "Eamon Worden, Jiayi Zhang, Shashank Sonkar, Yanping Pei, Sarah Miller, Wen-Chiang Ivan Lim, Morgan Lee, Adam Sales, Neil Heffernan",
+      "source": "arXiv, preprint 2612.21169",
+      "url": "https://arxiv.org/abs/2612.21169",
+      "abstract": "Two simultaneous randomized trials with 21,692 students tested LLM-generated hints, vetted with two experienced teachers, for 3,861 common wrong answers in seventh-grade math. Among students who had missed their previous five problems, hints beat simple right/wrong feedback for correcting the answer (55.6% vs. 52.1%) and for solving the next problem unaided (42.5% vs. 40.8%); no difference was found between LLM and teacher-written hints. A post hoc analysis suggests the benefit is greater when the error shows partial understanding than when it is a careless slip.",
+      "resume": {
+        "q": "Des indices rédigés par une IA et relus par des enseignants aident-ils les élèves à corriger leurs erreurs, et dans quels cas ?",
+        "m": "Deux essais randomisés simultanés, 21 692 élèves, exercices de mathématiques de niveau 5e faits en classe et à la maison. Indices préparés pour 3 861 mauvaises réponses fréquentes avec deux enseignants expérimentés, puis analyse a posteriori du type d'erreur.",
+        "r": "Chez les élèves ayant échoué aux cinq problèmes précédents, l'indice fait mieux qu'un simple « juste / faux » : 55,6 % contre 52,1 % de corrections, et 42,5 % contre 40,8 % de réussite autonome au problème suivant. Aucune différence constatée entre indices de l'IA et indices d'enseignants. Le gain est plus grand quand l'erreur révèle une compréhension partielle que pour une étourderie.",
+        "p": "Dans un quiz, réserver les feedbacks explicatifs aux erreurs qui traduisent une idée à moitié comprise. L'IA peut aider à les rédiger en volume, avec une relecture humaine."
+      },
+      "vulga": "Un indice court aide-t-il vraiment celui qui se trompe ? Imaginez un randonneur : s'il est presque sur le bon sentier, un panneau suffit ; s'il a seulement trébuché, le panneau ne lui apprend rien. Cette vaste étude suggère la même chose. Des indices écrits par une IA, puis relus par des enseignants, aident un peu plus que « juste / faux » les élèves en difficulté, surtout quand l'erreur montre une compréhension partielle. Dans vos quiz, soignez donc les retours sur les erreurs typiques. Limite : les gains sont modestes (2 à 4 points), mesurés à très court terme, et l'analyse par type d'erreur a été ajoutée après coup.",
+      "trad": {
+        "titre": "Est-ce « l'élève » ou « l'idée fausse » ? Déployer à grande échelle la rétroaction grâce aux grands modèles de langage et examiner quand elle aide",
+        "resume": "Deux essais randomisés simultanés portant sur 21 692 élèves ont testé des indices générés par un grand modèle de langage (large language model, LLM), vérifiés avec deux enseignants expérimentés, pour 3 861 mauvaises réponses fréquentes en mathématiques de 7e année (équivalent de la 5e). Chez les élèves ayant échoué aux cinq problèmes précédents, les indices ont fait mieux qu'une simple rétroaction juste/faux (feedback) pour corriger la réponse (55,6 % contre 52,1 %) et pour résoudre le problème suivant sans aide (42,5 % contre 40,8 %) ; aucune différence n'a été constatée entre les indices du LLM et ceux rédigés par des enseignants. Une analyse a posteriori (post hoc) suggère que le bénéfice est plus grand lorsque l'erreur révèle une compréhension partielle que lorsqu'il s'agit d'une étourderie."
+      },
+      "addedAt": "2026-12-18T03:23:33+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "vonhippel-2026-mississippi-miracle",
+      "type": "paper",
+      "lang": "en",
+      "theme": "politiques",
+      "date": "2026-12-11",
+      "title": "Genesis of the Mississippi Miracle: State Reading Reforms and K-3 Reading Skills, 2013-2019",
+      "authors": "Paul von Hippel, Erin K. Hogan, Yujin Kwon, Zijing He, Francisca Bogolasky Fliman",
+      "source": "EdWorkingPapers n° 26-1672, Annenberg Institute (Brown University)",
+      "url": "https://doi.org/10.26300/r6kc-zt42",
+      "abstract": "Using K-3 test scores, data on teacher training, coaching, preschool and retention, and interviews with 27 teachers, the authors examine where Mississippi's reading gains after its 2013 reforms came from. Kindergarten scores rose by more than 0.3 SD by 2016-17, and about 70% of teachers were trained in the science of reading within two years; at that average training level, school value-added in kindergarten was about 0.14 SD higher. Preschool did not explain the gains, and third-grade retention accounted for only a quarter of the fourth-grade increase.",
+      "resume": {
+        "q": "D'où viennent les progrès en lecture du Mississippi après les réformes de 2013 : formation des enseignants, préscolaire ou redoublement ?",
+        "m": "Analyse des scores de la grande section au CE2, de données sur la formation, l'accompagnement (coaching), le préscolaire et le redoublement, plus des entretiens avec 27 enseignants.",
+        "r": "Les scores de grande section montent de plus de 0,3 écart-type dès 2016-2017, reculent en CP-CE1, puis remontent en CE2. Environ 70 % des enseignants sont formés en deux ans ; ce niveau de formation est associé à une valeur ajoutée supérieure d'environ 0,14 écart-type en grande section, et l'appui de coachs à 0,08. Le redoublement n'explique qu'un quart de la hausse en CM1, le préscolaire ne l'explique pas.",
+        "p": "Un plan de formation pèse davantage quand il touche vite une majorité de l'équipe et s'accompagne de coaching : les enseignants non formés ont aussi appris de leurs collègues."
+      },
+      "vulga": "Comment un État américain a-t-il fait progresser ses élèves en lecture ? On cherchait l'ingrédient miracle ; l'étude décrit plutôt une recette, comme un pain qui demande farine, levure et temps de pousse. Former vite environ 70 % des enseignants aux méthodes de lecture appuyées sur la recherche, et envoyer des coachs, va de pair avec de meilleurs résultats dès la grande section. Le redoublement n'explique qu'une petite part des gains. Pour un plan de formation, visez donc le collectif et le suivi sur le terrain. Limite : ces données montrent des associations entre écoles ; elles ne permettent pas d'isoler parfaitement l'effet de chaque mesure.",
+      "trad": {
+        "titre": "Genèse du miracle du Mississippi : réformes de la lecture à l'échelle de l'État et compétences en lecture de la maternelle au CE2, 2013-2019",
+        "resume": "À partir des scores aux tests de la grande section au CE2 (K-3), de données sur la formation des enseignants, l'accompagnement (coaching), le préscolaire et le redoublement, et d'entretiens avec 27 enseignants, les auteurs examinent d'où viennent les progrès en lecture du Mississippi après ses réformes de 2013. Les scores de grande section ont augmenté de plus de 0,3 écart-type en 2016-2017, et environ 70 % des enseignants ont été formés à la science de la lecture (science of reading) en deux ans ; à ce niveau moyen de formation, la valeur ajoutée (value-added) des écoles en grande section était supérieure d'environ 0,14 écart-type. Le préscolaire n'expliquait pas les progrès, et le redoublement en CE2 ne représentait qu'un quart de la hausse en CM1."
+      },
+      "addedAt": "2026-12-18T03:23:33+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "depp-2026-ni-26-54-specialites",
+      "type": "report",
+      "lang": "fr",
+      "theme": "politiques",
+      "date": "2026-12-15",
+      "title": "Les choix d'enseignements de spécialité dans la voie générale au lycée : sources d'information et motivations",
+      "authors": "P. Dieusaert, C. Monléon, F. Schneider",
+      "source": "DEPP, Note d'information n° 26.54",
+      "url": "https://doi.org/10.48464/ni-26-54",
+      "abstract": "La DEPP étudie comment des élèves entrés en CP en 2011 ont choisi leurs spécialités au lycée général. Les mathématiques arrivent en tête, choisies par environ 65 % des élèves en fin de seconde, mais par 57 % des filles contre 76 % des garçons ; 45 % des filles qui les suivent les abandonnent en fin de première, contre 28 % des garçons. Le projet d'avenir, les résultats et le goût de la matière guident les choix, et environ un élève sur cinq dit avoir renoncé à une spécialité souhaitée.",
+      "resume": {
+        "q": "Comment les lycéens choisissent-ils leurs spécialités, et sur quelles informations s'appuient-ils ?",
+        "m": "Note statistique de la DEPP sur une cohorte d'élèves entrés en CP en 2011 ; effectif non précisé dans le résumé disponible. Chiffres détaillés recoupés avec l'analyse du Café pédagogique (17 décembre 2026).",
+        "r": "En fin de seconde, 57 % des filles et 76 % des garçons choisissent les maths ; en terminale, 31 % et 55,1 %. Les élèves d'origine très favorisée les choisissent à 74 %, ceux d'origine défavorisée à 58 %. Sources d'information citées : internet et réseaux sociaux (47 %), parents (47 %), enseignants (44 %). 22 % ont renoncé à une spécialité souhaitée.",
+        "p": "Utile pour penser l'accompagnement au choix d'un parcours : l'information ne circule pas de la même façon selon le milieu, et un choix affiché comme libre reflète aussi la confiance en soi."
+      },
+      "vulga": "Choisit-on librement ses spécialités au lycée ? C'est comme un buffet : tout le monde a accès aux mêmes plats, mais certains ont un proche qui connaît la carte. Selon la DEPP, le service statistique du ministère, les élèves très favorisés s'appuient davantage sur leurs parents, les autres plutôt sur internet. Les filles choisissent moins souvent les maths et les abandonnent plus souvent, même à profil comparable. Quand vous proposez un parcours à la carte, prévoyez donc un vrai temps de conseil pour chacun. Limite : la note décrit des choix et des motifs déclarés ; elle ne mesure pas directement ce qui provoque les écarts.",
+      "addedAt": "2026-12-18T03:23:33+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "hechinger-2026-teacher-chatbots-nber",
+      "type": "article",
+      "lang": "en",
+      "theme": "ia",
+      "date": "2026-12-14",
+      "title": "First major US study of AI chatbots for teachers shows test scores increased in the districts that purchased them",
+      "authors": "Jill Barshay",
+      "source": "The Hechinger Report (Proof Points)",
+      "url": "https://hechingerreport.org/proof-points-ai-chatbots-teachers/",
+      "abstract": "Jill Barshay reports on a National Bureau of Economic Research working paper by Campos, Chyn, Lee and Singleton covering more than 350 US districts that bought AI platforms designed for teachers. About two years after adoption, math and reading scores were up by about 0.07 standard deviations on average, and by about 0.15 in middle school math. She cautions that adopting districts were wealthier and higher-achieving, and that the study tracks purchases rather than individual teachers' use.",
+      "resume": {
+        "q": "Les outils d'IA destinés aux enseignants, et non aux élèves, font-ils progresser les classes ?",
+        "m": "Article de presse sur un document de travail du NBER (n° 36146, https://doi.org/10.3386/w36146), dont le résumé confirme le résultat principal. Plus de 350 districts, 4 243 écoles, 36 États, niveaux CE2 à 4e ; comparaison avant/après avec des districts non équipés.",
+        "r": "Gain d'environ 0,07 écart-type en maths et en lecture deux ans après l'achat, et d'environ 0,15 en maths au collège, pour un coût d'environ 4 dollars par élève. Pistes d'explication : supports plus différenciés et formations accompagnant l'outil. Réserves : districts acheteurs plus favorisés, usage réel de chaque enseignant non mesuré.",
+        "p": "Un argument pour équiper et former d'abord les formateurs, en visant la préparation et la différenciation plutôt que l'IA en libre accès côté apprenants. Le mécanisme reste à démontrer."
+      },
+      "trad": {
+        "titre": "Première grande étude américaine sur les chatbots d'IA pour enseignants : les scores aux tests ont augmenté dans les districts qui en ont acheté",
+        "resume": "Jill Barshay présente un document de travail (working paper) du National Bureau of Economic Research, signé Campos, Chyn, Lee et Singleton, portant sur plus de 350 districts américains ayant acheté des plateformes d'IA conçues pour les enseignants. Environ deux ans après l'adoption, les scores en mathématiques et en lecture avaient augmenté d'environ 0,07 écart-type (standard deviation) en moyenne, et d'environ 0,15 en mathématiques au collège. Elle met en garde : les districts adoptants étaient plus aisés et de meilleur niveau, et l'étude suit les achats plutôt que l'usage de chaque enseignant."
+      },
+      "addedAt": "2026-12-18T03:23:33+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "cafe-2026-ia-primaire-oubliee",
+      "type": "article",
+      "lang": "fr",
+      "theme": "ia",
+      "date": "2026-12-11",
+      "title": "L'IA en primaire, la grande oubliée ?",
+      "authors": "Bruno Devauchelle",
+      "source": "Le Café pédagogique",
+      "url": "https://www.cafepedagogique.net/2026/12/11/lia-au-primaire-la-grande-oubliee/",
+      "abstract": "Bruno Devauchelle estime que l'école primaire reste le parent pauvre du numérique éducatif, alors que des enfants, surtout en cycle 3, utilisent déjà l'IA pour leurs devoirs. Le cadre d'usage de 2025 écarte l'IA générative avant la 4e et la sensibilisation prévue reste floue sur le plan pédagogique. Il propose dix pistes d'activités sans ordinateur, de la logique algorithmique au repérage des biais et des fausses informations.",
+      "resume": {
+        "q": "Que peut faire l'école primaire face à l'IA, quand les élèves l'utilisent déjà hors de la classe ?",
+        "m": "Tribune appuyée sur les textes officiels (cadre d'usage de 2025, note de service de janvier 2026) et des ressources Canopé, Eduscol et Primabord. Pas de données chiffrées.",
+        "r": "L'IA générative est exclue pour les élèves avant la 4e, mais les usages à la maison existent. L'auteur avance dix pistes sans écran : traitement de données, logique algorithmique, détection des biais et des fausses informations. Ne rien faire risquerait, selon lui, d'accroître l'illectronisme et les inégalités d'usage.",
+        "p": "Les activités « débranchées » se transposent bien aux adultes peu à l'aise avec le numérique : on peut faire comprendre le principe d'une IA avant d'ouvrir l'outil."
+      },
+      "addedAt": "2026-12-18T03:23:33+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "cafe-2026-dette-curriculaire",
+      "type": "article",
+      "lang": "fr",
+      "theme": "cognition",
+      "date": "2026-12-15",
+      "title": "Dette curriculaire : les savoirs oubliés ont un coût",
+      "authors": "Nawal Madjoudj",
+      "source": "Le Café pédagogique (Idées / Débats)",
+      "url": "https://www.cafepedagogique.net/2026/12/15/dette-curriculaire-les-savoirs-oublies-ont-un-cout/",
+      "abstract": "Cette enseignante de mathématiques nomme « dette curriculaire » le temps que l'école passe, année après année, à reconstruire des savoirs qui auraient dû rester acquis. Elle s'appuie notamment sur les travaux concernant la récupération en mémoire et l'espacement des révisions pour défendre des apprentissages durables. Selon elle, le débat sur les outils (calculatrice, Python, IA) masque cette question : ils aident surtout ceux qui ont déjà des bases solides.",
+      "resume": {
+        "q": "Que coûte le fait de réapprendre sans cesse ce qui a été oublié ?",
+        "m": "Tribune d'une professeure de mathématiques, docteure et membre de l'IREM de Bretagne. Elle mobilise des références de sciences cognitives (Dehaene) et de didactique (Brousseau, Chevallard), sans données chiffrées.",
+        "r": "L'oubli non anticipé se paie plus tard en heures de reprise. Des rappels répétés et espacés consolident les bases, et les outils ne remplacent pas la compréhension. L'autrice refuse le discours sur la baisse du niveau et plaide pour articuler fondamentaux et technologies.",
+        "p": "Une notion parlante pour défendre des temps de réactivation dans un parcours : prévoir dès la conception quand et comment chaque acquis clé sera rappelé."
+      },
+      "addedAt": "2026-12-18T03:23:33+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "debruyckere-2026-pomodoro",
+      "type": "article",
+      "lang": "en",
+      "theme": "charge",
+      "date": "2026-12-14",
+      "title": "The power of the tomato: working less and getting more done?",
+      "authors": "Pedro De Bruyckere",
+      "source": "From experience to meaning…",
+      "url": "https://theeconomyofmeaning.com/2026/12/14/the-power-of-the-tomato-working-less-and-getting-more-done/",
+      "abstract": "Pedro De Bruyckere discusses two experiments by Jung Ae Park and colleagues in Learning and Instruction, with 223 South Korean university students. Working in 10-minute blocks with 2-minute breaks and a visible countdown led to better performance on sudoku and simple math than working without breaks or pausing after each section (d = 0.57 to 0.84 after 30 minutes of work). He stresses that the study measured performance on short tasks, not learning or retention, and did not test the classic 25-minute format.",
+      "resume": {
+        "q": "Des blocs de travail courts, chronométrés et entrecoupés de pauses, améliorent-ils la performance ?",
+        "m": "Billet d'un chercheur en éducation sur un article de Learning and Instruction (https://doi.org/10.1016/j.learninstruc.2026.102518) : deux expériences, 223 étudiants sud-coréens répartis au hasard en trois conditions.",
+        "r": "Les blocs de 10 minutes suivis de 2 minutes de pause font mieux que les deux autres conditions (d de 0,57 à 0,84 après 30 minutes de travail). À temps total égal (34 minutes), l'avantage sur le groupe sans pause reste significatif en calcul, mais plus au sudoku. Faire une pause après chaque section ne change rien de significatif.",
+        "p": "En classe virtuelle ou en e-learning, tester des séquences courtes avec minuteur visible et vraies pauses pour les tâches d'entraînement. Rien ne dit encore que l'on retient mieux."
+      },
+      "trad": {
+        "titre": "Le pouvoir de la tomate : travailler moins et en faire plus ?",
+        "resume": "Pedro De Bruyckere commente deux expériences de Jung Ae Park et ses collègues parues dans Learning and Instruction, menées auprès de 223 étudiants sud-coréens. Travailler par blocs de 10 minutes avec 2 minutes de pause et un compte à rebours visible a conduit à de meilleures performances au sudoku et en calcul simple que travailler sans pause ou faire une pause après chaque section (d = 0,57 à 0,84 après 30 minutes de travail). Il souligne que l'étude mesurait la performance sur des tâches courtes, et non l'apprentissage ou la rétention (retention), et qu'elle n'a pas testé le format classique de 25 minutes."
+      },
+      "addedAt": "2026-12-18T03:23:33+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "debruyckere-2026-teacher-mistakes",
+      "type": "article",
+      "lang": "en",
+      "theme": "evaluation",
+      "date": "2026-12-15",
+      "title": "How do you deal with your own mistakes as a teacher?",
+      "authors": "Pedro De Bruyckere",
+      "source": "From experience to meaning…",
+      "url": "https://theeconomyofmeaning.com/2026/12/15/how-do-you-deal-with-your-own-mistakes-as-a-teacher/",
+      "abstract": "This post reviews research by Porter, Leary and Cimpian in Developmental Psychology: five sub-studies with 1,409 participants on teachers who admit their own limits and mistakes. Such teachers made students feel more accepted, more interested and more willing to admit confusion, while being rated slightly less knowledgeable in one experiment. The link with later grades was very small, and the real-classroom part (411 students) is only correlational.",
+      "resume": {
+        "q": "Qu'arrive-t-il quand un enseignant reconnaît ses erreurs devant ses élèves ?",
+        "m": "Billet d'un chercheur en éducation sur un article de Developmental Psychology (https://doi.org/10.1037/dev0001843) : cinq sous-études, 1 409 participants. Quatre reposent sur des scénarios fictifs, la cinquième sur 411 élèves de deux établissements américains.",
+        "r": "Face à un enseignant qui admet ses limites, les élèves se disent mieux acceptés, plus intéressés et plus prêts à avouer qu'ils n'ont pas compris. Dans une expérience, il est jugé légèrement moins savant. Le lien avec les notes ultérieures est très faible.",
+        "p": "Pour que l'évaluation formative fonctionne, il faut que l'on ose montrer ses erreurs : un formateur qui reconnaît les siennes peut y contribuer, sans en attendre un effet direct sur les résultats."
+      },
+      "trad": {
+        "titre": "Comment gérez-vous vos propres erreurs en tant qu'enseignant ?",
+        "resume": "Ce billet passe en revue une recherche de Porter, Leary et Cimpian parue dans Developmental Psychology : cinq sous-études, 1 409 participants, sur les enseignants qui reconnaissent leurs limites et leurs erreurs. Ces enseignants amenaient les élèves à se sentir plus acceptés, plus intéressés et plus disposés à admettre leur confusion, tout en étant jugés légèrement moins savants dans une expérience. Le lien avec les notes ultérieures était très faible, et la partie menée en classe réelle (411 élèves) est seulement corrélationnelle."
+      },
+      "addedAt": "2026-12-18T03:23:33+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "murdoch-2026-older-workers-ai",
+      "type": "article",
+      "lang": "en",
+      "theme": "adultes",
+      "date": "2026-12-16",
+      "title": "Training alone not enough for older workers in the AI era",
+      "authors": "Murdoch University",
+      "source": "EurekAlert! (press release, Murdoch University)",
+      "url": "https://www.eurekalert.org/news-releases/1156238",
+      "abstract": "This university press release presents a study led by Eleanor Zhai in Acta Psychologica on 1,449 workers aged 50 and over in 28 European countries. Learning new skills, career advancement and workplace support were all linked to higher job satisfaction. Among workers whose occupation is more exposed to replacement by AI, career advancement mattered more and learning new skills had a weaker effect.",
+      "resume": {
+        "q": "La formation suffit-elle à soutenir les salariés de plus de 50 ans dont le métier est exposé à l'IA ?",
+        "m": "Communiqué de l'université Murdoch sur une étude observationnelle parue dans Acta Psychologica (https://doi.org/10.1016/j.actpsy.2026.108051) : 1 449 salariés de 50 ans et plus, 28 pays européens.",
+        "r": "Apprendre, progresser dans sa carrière et être soutenu vont de pair avec une plus grande satisfaction au travail. Quand le risque de remplacement par l'IA est élevé, l'évolution de carrière compte davantage et l'apprentissage de nouvelles compétences pèse moins. Tailles d'effet : non précisé dans le résumé disponible.",
+        "p": "Relier chaque formation à une perspective concrète (poste, mission, reconnaissance), surtout pour les seniors. Attention : l'étude porte sur la satisfaction, pas sur les compétences acquises, et ne montre que des associations."
+      },
+      "trad": {
+        "titre": "La formation seule ne suffit pas pour les travailleurs âgés à l'ère de l'IA",
+        "resume": "Ce communiqué universitaire présente une étude dirigée par Eleanor Zhai, parue dans Acta Psychologica, portant sur 1 449 travailleurs de 50 ans et plus dans 28 pays européens. L'apprentissage de nouvelles compétences, l'évolution de carrière et le soutien au travail étaient tous associés à une plus grande satisfaction au travail (job satisfaction). Chez les travailleurs dont le métier est plus exposé au remplacement par l'IA, l'évolution de carrière comptait davantage et l'apprentissage de nouvelles compétences avait un effet plus faible."
+      },
+      "addedAt": "2026-12-18T03:23:33+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "debruyckere-2026-parents-education",
+      "type": "article",
+      "lang": "en",
+      "theme": "politiques",
+      "date": "2026-12-17",
+      "title": "Why do children of highly educated parents perform better at school?",
+      "authors": "Pedro De Bruyckere",
+      "source": "From experience to meaning…",
+      "url": "https://theeconomyofmeaning.com/2026/12/17/why-do-children-of-highly-educated-parents-perform-better-at-school/",
+      "abstract": "The post examines a Norwegian registry study by Elsje van Bergen and colleagues (Journal of Child Psychology and Psychiatry), whose intergenerational analysis covers 585,438 children aged 10 to 14. Children of the least and most educated parents differ by 1.15 standard deviations on average; the model attributes about 67% of the parent-child correlation (about .32) to genetic transmission, 11% to the parents' own educational environment and 22% to the wider family environment. The author insists that these shares depend on model assumptions and the Norwegian context, and that heritable does not mean unchangeable.",
+      "resume": {
+        "q": "Pourquoi les enfants de parents très diplômés réussissent-ils mieux à l'école ?",
+        "m": "Billet critique sur une étude de registres norvégiens (https://doi.org/10.1111/jcpp.70273) : 585 438 enfants de 10 à 14 ans, en comparant des apparentés plus ou moins proches.",
+        "r": "L'écart moyen entre enfants de parents peu et très diplômés atteint 1,15 écart-type. Le modèle attribue environ 67 % de la corrélation parents-enfants (environ 0,32) à la transmission génétique, 11 % à l'environnement éducatif des parents et 22 % à celui de la famille élargie. Plus d'un quart des enfants des parents les moins diplômés dépassent pourtant la médiane nationale.",
+        "p": "Un bon exemple de lecture prudente des chiffres : ces pourcentages décrivent une corrélation dans un pays donné, pas le destin d'un apprenant. Ils ne disent rien de l'efficacité d'un enseignement."
+      },
+      "trad": {
+        "titre": "Pourquoi les enfants de parents très diplômés réussissent-ils mieux à l'école ?",
+        "resume": "Le billet examine une étude de registres norvégiens d'Elsje van Bergen et ses collègues (Journal of Child Psychology and Psychiatry), dont l'analyse intergénérationnelle porte sur 585 438 enfants de 10 à 14 ans. Les enfants des parents les moins et les plus diplômés diffèrent de 1,15 écart-type en moyenne ; le modèle attribue environ 67 % de la corrélation parents-enfants (environ 0,32) à la transmission génétique (genetic transmission), 11 % à l'environnement éducatif propre aux parents et 22 % à l'environnement de la famille élargie. L'auteur insiste sur le fait que ces parts dépendent des hypothèses du modèle et du contexte norvégien, et qu'héritable ne veut pas dire immuable."
+      },
+      "addedAt": "2026-12-18T03:23:33+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "debruyckere-2026-adhd-attainment",
+      "type": "article",
+      "lang": "en",
+      "theme": "politiques",
+      "date": "2026-12-16",
+      "title": "ADHD, educational attainment and the role of social background",
+      "authors": "Pedro De Bruyckere",
+      "source": "From experience to meaning…",
+      "url": "https://theeconomyofmeaning.com/2026/12/16/adhd-educational-attainment-and-the-role-of-social-background/",
+      "abstract": "The post presents a Finnish register study by Niina Metsä-Simola and colleagues (Social Science & Medicine) comparing 4,355 children diagnosed with ADHD with 41,861 children without a diagnosis. By age 20, 59% vs. 82% had an upper secondary qualification, and just over 7% vs. just over 21% were enrolled in higher education. For most outcomes the gap was largest among children from privileged backgrounds, but for obtaining any upper secondary qualification it was largest among the less privileged; the data cannot establish causes or account for symptom severity.",
+      "resume": {
+        "q": "Le lien entre TDAH et parcours scolaire varie-t-il selon le milieu social ?",
+        "m": "Billet d'un chercheur en éducation sur une étude de registres finlandais (https://doi.org/10.1016/j.socscimed.2026.120033) : 4 355 enfants diagnostiqués entre 6 et 16 ans, comparés à 41 861 autres.",
+        "r": "À 20 ans, 59 % des jeunes avec TDAH ont un diplôme du secondaire supérieur, contre 82 % ; un peu plus de 7 % sont dans le supérieur, contre un peu plus de 21 %. L'écart est plus marqué chez les plus favorisés pour les résultats et les études longues, et chez les moins favorisés pour l'obtention d'un diplôme du secondaire. Il est aussi plus net chez les filles.",
+        "p": "Rappel utile pour l'accessibilité des formations : une moyenne cache des situations très différentes, et un même trouble n'appelle pas les mêmes aménagements pour tous."
+      },
+      "trad": {
+        "titre": "TDAH, niveau d'études atteint et rôle de l'origine sociale",
+        "resume": "Le billet présente une étude de registres finlandais de Niina Metsä-Simola et ses collègues (Social Science & Medicine) comparant 4 355 enfants ayant un diagnostic de TDAH (ADHD) à 41 861 enfants sans diagnostic. À 20 ans, 59 % contre 82 % avaient un diplôme du secondaire supérieur (upper secondary qualification), et un peu plus de 7 % contre un peu plus de 21 % étaient inscrits dans l'enseignement supérieur. Pour la plupart des indicateurs, l'écart était le plus grand chez les enfants de milieux favorisés, mais pour l'obtention d'un diplôme du secondaire supérieur, quel qu'il soit, il était le plus grand chez les moins favorisés ; les données ne permettent pas d'établir des causes ni de tenir compte de la sévérité des symptômes."
+      },
+      "addedAt": "2026-12-18T03:23:33+01:00",
       "by": "veille"
     }
   ]
