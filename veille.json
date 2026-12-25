@@ -1,6 +1,6 @@
 {
-  "lastRun": "2026-12-18T03:23:33+01:00",
-  "note": "Semaine du 11 au 18 décembre 2026 : 13 nouveautés",
+  "lastRun": "2026-12-25T03:33:42+01:00",
+  "note": "Semaine du 18 au 25 décembre 2026 : 8 nouveautés",
   "items": [
     {
       "id": "contractor-reyes-2026",
@@ -2010,6 +2010,188 @@
         "resume": "Le billet présente une étude de registres finlandais de Niina Metsä-Simola et ses collègues (Social Science & Medicine) comparant 4 355 enfants ayant un diagnostic de TDAH (ADHD) à 41 861 enfants sans diagnostic. À 20 ans, 59 % contre 82 % avaient un diplôme du secondaire supérieur (upper secondary qualification), et un peu plus de 7 % contre un peu plus de 21 % étaient inscrits dans l'enseignement supérieur. Pour la plupart des indicateurs, l'écart était le plus grand chez les enfants de milieux favorisés, mais pour l'obtention d'un diplôme du secondaire supérieur, quel qu'il soit, il était le plus grand chez les moins favorisés ; les données ne permettent pas d'établir des causes ni de tenir compte de la sévérité des symptômes."
       },
       "addedAt": "2026-12-18T03:23:33+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "vierhauser-2026-getting-it-done",
+      "type": "paper",
+      "lang": "en",
+      "theme": "ia",
+      "date": "2026-12-22",
+      "title": "Getting It Done or Learning to Do It? How Programming Students Navigate Generative AI",
+      "authors": "Michael Vierhauser, Iris Groher, Gordon Fraser",
+      "source": "arXiv (preprint)",
+      "url": "https://arxiv.org/abs/2612.31456",
+      "abstract": "This mixed-methods survey asked Computer Science and Business Informatics students at two universities how they use generative AI, combining 96 complete responses with coded free-text answers (159 answers from 66 students). 86% use generative AI at least several times a week, while only 12% say their instructors encourage that level of use; most students see the tools both as an always-available tutor and as a threat to their learning, some noticing gaps in their own understanding only at exam time. Students often set personal usage rules that they struggle to keep under workload and peer pressure, and the authors derive seven recommendations, such as making expectations explicit and assessing individual understanding.",
+      "resume": {
+        "q": "Comment des étudiants en programmation utilisent-ils l'IA générative, et comment vivent-ils la tension entre « finir le travail » et « apprendre à le faire » ?",
+        "m": "Enquête par questionnaire à méthodes mixtes dans deux universités : 96 réponses complètes analysées de façon descriptive et 159 réponses libres de 66 étudiants codées de manière inductive.",
+        "r": "86 % des étudiants utilisent l'IA générative au moins plusieurs fois par semaine, mais seuls 12 % disent que leurs enseignants encouragent cette fréquence. La plupart y voient à la fois un tuteur disponible en permanence et un risque pour leur apprentissage ; certains découvrent leurs lacunes à l'examen. Les règles d'usage qu'ils se fixent tiennent mal face à la charge de travail et à la pression des pairs.",
+        "p": "Expliciter ce qui est attendu de l'usage de l'IA dans chaque activité, évaluer la compréhension individuelle (pas seulement le livrable) et préserver de vraies phases de pratique sans assistance."
+      },
+      "vulga": "Quand l'IA peut écrire le code à leur place, les étudiants apprennent-ils encore à programmer ? Cette enquête suggère qu'ils sont tiraillés. C'est comme avoir un GPS toujours allumé : on arrive à destination, mais on ne retient pas le chemin, et on s'en rend compte le jour où la batterie lâche (ici, l'examen). Presque tous utilisent l'IA chaque semaine, et beaucoup se fixent des règles qu'ils ont du mal à tenir quand les rendus s'accumulent. En formation, cela invite à dire clairement quand l'IA est permise, et à vérifier ce que chacun sait faire seul. Limite : enquête déclarative sur un petit échantillon de deux universités.",
+      "trad": {
+        "titre": "Finir le travail ou apprendre à le faire ? Comment les étudiants en programmation composent avec l'IA générative",
+        "resume": "Cette enquête à méthodes mixtes (mixed-methods survey) a interrogé des étudiants en informatique et en informatique de gestion de deux universités sur leur usage de l'IA générative, en combinant 96 réponses complètes et des réponses libres codées (159 réponses de 66 étudiants). 86 % utilisent l'IA générative au moins plusieurs fois par semaine, alors que seuls 12 % disent que leurs enseignants encouragent ce niveau d'usage ; la plupart voient ces outils à la fois comme un tuteur toujours disponible et comme une menace pour leur apprentissage, certains ne remarquant les lacunes de leur propre compréhension qu'au moment de l'examen. Les étudiants se fixent souvent des règles d'usage personnelles qu'ils peinent à respecter sous la charge de travail et la pression des pairs, et les auteurs en tirent sept recommandations, comme rendre les attentes explicites et évaluer la compréhension individuelle."
+      },
+      "addedAt": "2026-12-25T03:33:42+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "depp-2026-ni-26-59-allophones",
+      "type": "report",
+      "lang": "fr",
+      "theme": "politiques",
+      "date": "2026-12-22",
+      "title": "86 100 élèves allophones nouvellement arrivés scolarisés en 2024-2025 : neuf sur dix bénéficient d'un soutien en français langue seconde",
+      "authors": "L. Brun",
+      "source": "DEPP, Note d'Information n° 26.59",
+      "url": "https://doi.org/10.48464/ni-26-59",
+      "abstract": "La DEPP dénombre 86 100 élèves allophones nouvellement arrivés scolarisés de l'école au lycée en 2024-2025, soit 2 400 de moins que l'année précédente. Huit sur dix avaient déjà été scolarisés avant leur arrivée en France et neuf sur dix bénéficient d'un soutien en français langue seconde (FLS), principalement en UPE2A ; 1 100 jeunes sont par ailleurs suivis par la MLDS et 1 800 attendent une affectation.",
+      "resume": {
+        "q": "Combien d'élèves allophones nouvellement arrivés sont scolarisés en France, et quel accompagnement linguistique reçoivent-ils ?",
+        "m": "Note statistique annuelle de la DEPP fondée sur l'enquête nationale auprès des établissements, pour l'année 2024-2025.",
+        "r": "86 100 élèves concernés (2 400 de moins qu'en 2023-2024) ; 8 sur 10 avaient déjà été scolarisés avant leur arrivée ; 9 sur 10 reçoivent un soutien en FLS, surtout en UPE2A (unités pédagogiques pour élèves allophones arrivants). 1 100 jeunes sont pris en charge par la mission de lutte contre le décrochage scolaire et 1 800 sont en attente de scolarisation.",
+        "p": "Ordre de grandeur utile pour qui conçoit des formations destinées aux enseignants de FLS ou à des publics allophones : la plupart arrivent avec un passé scolaire sur lequel s'appuyer."
+      },
+      "vulga": "Combien d'enfants arrivent en France sans parler français, et comment l'école les aide-t-elle ? La DEPP en compte 86 100 en 2024-2025. Imaginez arriver dans un pays où vous savez déjà lire et compter, mais dans une autre langue : c'est le cas de huit élèves sur dix. Neuf sur dix suivent des cours de français langue seconde (FLS, le français appris comme langue de scolarisation), souvent dans des dispositifs dédiés. À retenir : ces élèves ont des acquis à valoriser, pas seulement un manque à combler. Limite : la note décrit des effectifs et des dispositifs, elle ne mesure pas les progrès des élèves.",
+      "addedAt": "2026-12-25T03:33:42+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "johnson-2026-reperer-textes-ia-langues",
+      "type": "article",
+      "lang": "fr",
+      "theme": "ia",
+      "date": "2026-12-18",
+      "title": "À l'université, apprendre à repérer les textes écrits par IA (et en faire un atout pour progresser en langues)",
+      "authors": "Atheena Johnson",
+      "source": "The Conversation France",
+      "url": "https://theconversation.com/a-luniversite-apprendre-a-reperer-les-textes-ecrits-par-ia-et-en-faire-un-atout-pour-progresser-en-langues-297177",
+      "abstract": "Une linguiste de l'université Paris Nanterre compare des résumés en anglais (langue seconde) rédigés en 2019 par 58 étudiants à ceux produits par six modèles de langage à partir des mêmes diapositives. Les textes d'IA recourent davantage à la nominalisation : environ 26 à 36 expressions nominales pour 100 mots, contre 17 à 33 chez les étudiants. Plutôt que de compter sur le tatouage numérique, facile à contourner, l'autrice propose d'apprendre aux étudiants à reconnaître ces marques et à s'en servir comme point de comparaison pour enrichir leur propre écriture.",
+      "resume": {
+        "q": "Comment repérer un texte rédigé par une IA, et peut-on transformer ce repérage en levier d'apprentissage en langue étrangère ?",
+        "m": "Tribune d'une docteure en linguistique appliquée qui s'appuie sur sa propre comparaison : 58 résumés d'étudiants en psychologie et sciences de l'éducation (2019) face à ceux de six modèles (dont ChatGPT, Copilot, Gemini, Mistral) calibrés sur les niveaux A, B et C du CECRL.",
+        "r": "Les IA nominalisent davantage (environ 26 à 36 expressions nominales pour 100 mots, contre 17 à 33 pour les étudiants), notamment au niveau B. Le tatouage numérique des textes d'IA est fragile dès qu'on reformule. L'autrice reconnaît un échantillon modeste et une forte dépendance des résultats à la formulation des consignes.",
+        "p": "Piste concrète pour une activité de formation : faire comparer un texte produit par l'apprenant et un texte d'IA pour observer le style, plutôt que d'aborder l'IA uniquement sous l'angle de la triche."
+      },
+      "addedAt": "2026-12-25T03:33:42+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "cael-2026-star-academy-pedagogie",
+      "type": "article",
+      "lang": "fr",
+      "theme": "evaluation",
+      "date": "2026-12-22",
+      "title": "Se poser des questions pédagogiques avec la Star Academy",
+      "authors": "Céline Cael",
+      "source": "Cahiers pédagogiques",
+      "url": "https://www.cahiers-pedagogiques.com/article/se-poser-des-questions-pedagogiques-avec-la-star-academy",
+      "abstract": "Une enseignante de SES utilise l'émission Star Academy comme miroir de questions qui se posent en classe : coopération et compétition, classement hebdomadaire et feedback, rôle de la répétition et de l'entraînement, autonomie. Elle relève notamment que la saison 2026 a revu son classement pour mettre en avant les plus fortes progressions et qu'un bilan sans note joue un rôle plus formatif. Elle s'appuie sur Jacquard, Connac, Rancière et Meirieu, sans faire de l'émission un modèle.",
+      "resume": {
+        "q": "Que peut nous apprendre une émission de télé-crochet sur l'évaluation, la coopération et l'autonomie des apprenants ?",
+        "m": "Texte réflexif d'une professeure de lycée, appuyé sur des références pédagogiques (Albert Jacquard, Sylvain Connac, Jacques Rancière, Philippe Meirieu).",
+        "r": "Les classements hebdomadaires risquent de récompenser ceux qui sont déjà les meilleurs ; valoriser la progression et proposer un retour sans note sont plus formatifs. Les répétitions rappellent que l'on apprend surtout en s'entraînant. L'autonomie s'apprend à travers de vrais choix.",
+        "p": "Un support d'accroche pour animer une séquence de formation de formateurs sur l'évaluation formative et la compétition entre apprenants."
+      },
+      "addedAt": "2026-12-25T03:33:42+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "barshay-2026-top-proof-points",
+      "type": "article",
+      "lang": "en",
+      "theme": "ia",
+      "date": "2026-12-21",
+      "title": "ADHD, grade inflation, school shootings and AI: What the research reveals",
+      "authors": "Jill Barshay",
+      "source": "The Hechinger Report (Proof Points)",
+      "url": "https://hechingerreport.org/top-proof-points-2026/",
+      "abstract": "In her year-end column, Jill Barshay revisits ten education research stories of 2026. They include growing doubts about ADHD accommodations, an analysis of more than a million high school students linking grade inflation to lower later earnings, and a leading researcher's conclusion that anti-bullying and social-emotional programs did not prevent school shootings. Most of the list concerns AI: an audit finding serious flaws in AI-in-education meta-analyses, biased AI feedback, uniform AI-generated writing and mixed trials of teacher-facing tools, before closing on cellphone bans with at most small academic gains.",
+      "resume": {
+        "q": "Quelles recherches en éducation ont le plus marqué l'année 2026 selon la chroniqueuse Proof Points ?",
+        "m": "Rétrospective d'une journaliste spécialisée qui reprend dix de ses chroniques de l'année, chacune adossée à une ou plusieurs études.",
+        "r": "Les aménagements pour le TDAH sont de plus en plus remis en question ; l'inflation des notes est associée à des revenus plus faibles plus tard (analyse portant sur plus d'un million de lycéens). Côté IA : un audit révèle des failles graves dans des méta-analyses, une étude de Stanford montre un feedback biaisé, les écrits générés par IA sont uniformes et les essais d'outils pour enseignants donnent des résultats mitigés. Les interdictions du téléphone n'apportent au mieux que de petits gains scolaires.",
+        "p": "Une bonne liste de lecture de fin d'année pour vérifier ses convictions : beaucoup d'effets annoncés de l'IA ne résistent pas à un examen rigoureux."
+      },
+      "trad": {
+        "titre": "TDAH, inflation des notes, fusillades scolaires et IA : ce que révèle la recherche",
+        "resume": "Dans sa chronique de fin d'année, Jill Barshay revient sur dix sujets de recherche en éducation de 2026. On y trouve les doutes croissants sur les aménagements pour le TDAH (ADHD accommodations), une analyse portant sur plus d'un million de lycéens qui associe l'inflation des notes (grade inflation) à des revenus plus faibles par la suite, et la conclusion d'un chercheur de premier plan selon laquelle les programmes contre le harcèlement et d'apprentissage socio-émotionnel n'ont pas empêché les fusillades en milieu scolaire. L'essentiel de la liste concerne l'IA : un audit qui relève de graves défauts dans des méta-analyses sur l'IA en éducation, un feedback d'IA biaisé, des écrits générés par IA uniformes et des essais mitigés d'outils destinés aux enseignants, avant de conclure sur les interdictions du téléphone portable, aux bénéfices scolaires au mieux modestes."
+      },
+      "addedAt": "2026-12-25T03:33:42+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "edweek-2026-biggest-stories-charts",
+      "type": "article",
+      "lang": "en",
+      "theme": "adultes",
+      "date": "2026-12-21",
+      "title": "Education's Biggest Stories of 2026, in Charts",
+      "authors": "Maya Riser-Kositsky, Sean Cavanagh",
+      "source": "Education Week",
+      "url": "https://www.edweek.org/education/educations-biggest-stories-of-2026-in-charts/2026/12",
+      "abstract": "Education Week sums up 2026 through a series of charts. The largest evaluation of instructional coaching to date, in a large urban district that spent about $1 billion a year and supported more than 6,000 teachers, found no benefit for teacher retention or test scores; 82% of K-3 teachers surveyed by Fordham and RAND had taken science-of-reading training in the past two to three years. A survey of 651 teachers and 225 school and district leaders found professional development mostly seen as relevant, its failures mainly attributed to a lack of follow-up or to content disconnected from real challenges.",
+      "resume": {
+        "q": "Quels faits marquants de l'éducation américaine en 2026 ressortent des données ?",
+        "m": "Synthèse graphique de la rédaction d'Education Week, reprenant des enquêtes de l'EdWeek Research Center, une enquête Fordham/RAND et des évaluations publiées dans l'année.",
+        "r": "La plus grande évaluation du coaching pédagogique à ce jour (près de 1 000 mentors, plus de 6 000 enseignants accompagnés, environ 1 milliard de dollars par an) ne montre aucun effet sur la rétention des enseignants ni sur les scores. 82 % des enseignants de maternelle à CE2 interrogés ont suivi une formation alignée sur la science de la lecture. Selon 651 enseignants et 225 cadres, la formation continue est jugée pertinente ; quand elle ne l'est pas, c'est surtout faute de suivi ou de lien avec les problèmes réels.",
+        "p": "Deux rappels pour la formation d'adultes : un dispositif massif peut n'avoir aucun effet mesurable, et le suivi après la formation compte autant que son contenu."
+      },
+      "trad": {
+        "titre": "Les grands sujets de l'éducation en 2026, en graphiques",
+        "resume": "Education Week résume l'année 2026 à travers une série de graphiques. La plus grande évaluation du coaching pédagogique (instructional coaching) menée à ce jour, dans un grand district urbain qui y consacrait environ 1 milliard de dollars par an et accompagnait plus de 6 000 enseignants, n'a trouvé aucun bénéfice sur la rétention des enseignants ni sur les résultats aux tests ; 82 % des enseignants de la maternelle au CE2 (K-3) interrogés par Fordham et RAND avaient suivi une formation sur la science de la lecture (science of reading) au cours des deux ou trois dernières années. Une enquête auprès de 651 enseignants et de 225 responsables d'établissement et de district a montré que la formation continue (professional development) est surtout jugée pertinente, ses échecs étant principalement attribués à un manque de suivi ou à des contenus déconnectés des difficultés réelles."
+      },
+      "addedAt": "2026-12-25T03:33:42+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "edsurge-2026-ahead-2027",
+      "type": "article",
+      "lang": "en",
+      "theme": "ia",
+      "date": "2026-12-22",
+      "title": "What's Ahead for Education and Edtech in 2027",
+      "authors": "EdSurge Staff",
+      "source": "EdSurge",
+      "url": "https://www.edsurge.com/news/whats-ahead-for-education-and-edtech-in-2027",
+      "abstract": "EdSurge gathers contributors' predictions for 2027 after a year in which AI ran through most education stories. Many expect closer scrutiny of edtech and AI, a partial return to pen-and-paper and collaborative work, and the spread of outcomes-based contracts with vendors, already adopted by about 100 districts and states according to one contributor. Others point to weakened federal research capacity documented by the GAO and to agentic AI, able to plan and act on its own, as the next challenge for schools.",
+      "resume": {
+        "q": "Quelles tendances attendre pour l'éducation et les technologies éducatives en 2027 ?",
+        "m": "Article prospectif de la rédaction d'EdSurge compilant les avis de chercheurs, d'acteurs de l'edtech et d'associations ; première partie d'une série de fin d'année.",
+        "r": "Les contributeurs anticipent davantage d'exigence de preuves envers l'edtech et l'IA, un retour partiel au papier-crayon et au travail collaboratif, et l'essor des contrats fondés sur les résultats (environ 100 districts et États déjà concernés selon un intervenant, dix fois plus attendus). Un rapport du GAO décrit une capacité de recherche fédérale affaiblie. L'IA « agentique », capable de planifier et d'agir seule, est vue comme le prochain défi.",
+        "p": "Utile pour anticiper les questions des commanditaires : la demande de preuves d'efficacité et de résultats mesurables risque de s'étendre aux dispositifs de formation numérique."
+      },
+      "trad": {
+        "titre": "Ce qui attend l'éducation et les technologies éducatives en 2027",
+        "resume": "EdSurge rassemble les prévisions de contributeurs pour 2027, après une année où l'IA a traversé la plupart des sujets d'éducation. Beaucoup s'attendent à un examen plus attentif des technologies éducatives (edtech) et de l'IA, à un retour partiel au papier-crayon et au travail collaboratif, et à la diffusion des contrats fondés sur les résultats (outcomes-based contracts) avec les fournisseurs, déjà adoptés par environ 100 districts et États selon un contributeur. D'autres soulignent l'affaiblissement de la capacité fédérale de recherche documenté par le GAO, et l'IA agentique (agentic AI), capable de planifier et d'agir par elle-même, comme le prochain défi pour les écoles."
+      },
+      "addedAt": "2026-12-25T03:33:42+01:00",
+      "by": "veille"
+    },
+    {
+      "id": "debruyckere-2026-diminishing-returns-intelligence",
+      "type": "article",
+      "lang": "en",
+      "theme": "cognition",
+      "date": "2026-12-18",
+      "title": "The smarter you are, the less your intelligence explains?",
+      "authors": "Pedro De Bruyckere",
+      "source": "From experience to meaning…",
+      "url": "https://theeconomyofmeaning.com/2026/12/18/the-smarter-you-are-the-less-your-intelligence-explains/",
+      "abstract": "The post discusses a pre-registered meta-analysis by Moritz Breit and colleagues in Psychological Bulletin, which reanalysed raw data from 42,207 children and adolescents in 29 standardisation samples of 20 intelligence tests, mostly from Germany. It finds fairly strong support for Spearman's law of diminishing returns: the higher general intelligence, the less it accounts for performance on specific abilities, whereas the idea that abilities become less tied to general intelligence with age is not convincingly supported. In an illustrative model, the reliability of the general intelligence estimate drops from 0.83 at IQ 100 to 0.67 at IQ 130, which matters for identifying gifted children.",
+      "resume": {
+        "q": "Le poids de l'intelligence générale dans les performances cognitives est-il le même quel que soit le niveau de l'élève ?",
+        "m": "Billet d'un chercheur en éducation sur une méta-analyse préenregistrée de Breit et al. (Psychological Bulletin, https://doi.org/10.1037/bul0000531) : données brutes de 42 207 enfants et adolescents issues de 29 échantillons d'étalonnage de 20 tests (dont WISC et SON-R).",
+        "r": "La « loi des rendements décroissants » de Spearman est assez nettement confirmée : plus l'intelligence générale est élevée, moins elle explique les performances dans des aptitudes spécifiques. L'effet de l'âge n'est pas confirmé. Dans un modèle illustratif, la fiabilité de l'estimation passe de 0,83 à QI 100 à 0,67 à QI 130.",
+        "p": "Prudence avec un score global unique pour décrire un apprenant, surtout chez les profils à haut potentiel : les aptitudes spécifiques méritent d'être observées pour elles-mêmes."
+      },
+      "trad": {
+        "titre": "Plus on est intelligent, moins l'intelligence explique ?",
+        "resume": "Le billet présente une méta-analyse préenregistrée (pre-registered) de Moritz Breit et ses collègues parue dans Psychological Bulletin, qui a réanalysé les données brutes de 42 207 enfants et adolescents issues de 29 échantillons d'étalonnage (standardisation samples) de 20 tests d'intelligence, principalement en Allemagne. Elle apporte un soutien assez fort à la loi des rendements décroissants de Spearman (law of diminishing returns) : plus l'intelligence générale est élevée, moins elle explique la performance dans des aptitudes spécifiques, tandis que l'idée selon laquelle les aptitudes deviennent moins liées à l'intelligence générale avec l'âge n'est pas soutenue de façon convaincante. Dans un modèle illustratif, la fiabilité de l'estimation de l'intelligence générale passe de 0,83 à un QI de 100 à 0,67 à un QI de 130, ce qui compte pour l'identification des enfants à haut potentiel."
+      },
+      "addedAt": "2026-12-25T03:33:42+01:00",
       "by": "veille"
     }
   ]
